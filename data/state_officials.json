@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:49:11.970249+00:00",
+  "generated_at": "2026-12-07T22:19:10.677278+00:00",
   "sources": {
     "openstates_people": "https://github.com/openstates/people"
   },
@@ -21786,24 +21786,6 @@
         "state": "ID",
         "state_name": "Idaho",
         "url": "https://legislature.idaho.gov/legislators/membership/2023/id7805/"
-      }
-    ],
-    "ID:22a": [
-      {
-        "address": "P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720",
-        "chamber": "lower",
-        "district": "22A",
-        "district_key": "22a",
-        "email": "jvanderwoude@house.idaho.gov",
-        "image": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2017/directory/Vander%20Woude67.jpg",
-        "name": "John Vander Woude",
-        "openstates_id": "ocd-person/ed9290a6-47b1-4b24-8b61-0c0de9b45c73",
-        "party": "Republican",
-        "phone": "208-332-1037",
-        "social": {},
-        "state": "ID",
-        "state_name": "Idaho",
-        "url": "https://legislature.idaho.gov/legislators/membership/2023/id67/"
       }
     ],
     "ID:22b": [

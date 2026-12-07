@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:48:53.783572+00:00",
+  "generated_at": "2026-12-07T22:18:43.152636+00:00",
   "house_by_district": {
     "AK:0": [
       {
@@ -55,7 +55,8 @@
         "party": "Democrat",
         "phone": "202-225-4931",
         "social": {
-          "facebook": "congressman.shomari.figures",
+          "bluesky": "repscfigures.bsky.social",
+          "facebook": "61571773900898",
           "instagram": "repscfigures",
           "twitter": "repscfigures"
         },
@@ -124,7 +125,7 @@
         "party": "Republican",
         "phone": "202-225-4801",
         "social": {
-          "facebook": "repdalestrong",
+          "facebook": "dalestrongal",
           "instagram": "repdalestrong",
           "twitter": "RepDaleStrong"
         },
@@ -169,6 +170,7 @@
         "party": "Democrat",
         "phone": "202-225-2665",
         "social": {
+          "bluesky": "sewell.house.gov",
           "facebook": "RepSewell",
           "instagram": "repterriasewell",
           "twitter": "RepTerriSewell",
@@ -290,6 +292,7 @@
           "facebook": "aumuaamata",
           "twitter": "RepAmata",
           "twitter_id": "3026622545",
+          "youtube": "congresswomanaumuaamata2861",
           "youtube_id": "UCGdrLQbt1PYDTPsampx4t1A"
         },
         "state": "AS",
@@ -314,7 +317,6 @@
           "instagram_id": 181147397,
           "twitter": "RepDavid",
           "twitter_id": "229197216",
-          "youtube": "RepDavidSchweikert",
           "youtube_id": "UCVvuNVzkOUp7p_Pzkc6Zuvw"
         },
         "state": "AZ",
@@ -337,7 +339,7 @@
           "facebook": "100088851021670",
           "twitter": "RepEliCrane",
           "twitter_id": "1608891205902794753",
-          "youtube": "@rep.elicrane"
+          "youtube": "rep.elicrane"
         },
         "state": "AZ",
         "state_name": "Arizona",
@@ -356,6 +358,7 @@
         "party": "Democrat",
         "phone": "202-225-4065",
         "social": {
+          "bluesky": "repyassamin.bsky.social",
           "facebook": "RepYassAnsari",
           "instagram": "RepYassAnsari",
           "twitter": "RepYassAnsari"
@@ -377,8 +380,10 @@
         "party": "Democrat",
         "phone": "202-225-9888",
         "social": {
+          "bluesky": "repgregstanton.bsky.social",
           "facebook": "repgregstanton",
           "instagram": "repgregstanton",
+          "threads": "repgregstanton",
           "twitter": "RepGregStanton",
           "twitter_id": "1080885078425784320"
         },
@@ -424,9 +429,10 @@
         "social": {
           "facebook": "100089186535085",
           "instagram": "repjuanciscomani",
+          "linkedin": "repciscomani",
           "twitter": "RepCiscomani",
           "twitter_id": "1603530970593775616",
-          "youtube": "UCD329AYGX7YnMMSUaTKWHwA"
+          "youtube_id": "UCD329AYGX7YnMMSUaTKWHwA"
         },
         "state": "AZ",
         "state_name": "Arizona",
@@ -444,7 +450,13 @@
         "office": "1203 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-2435",
-        "social": {},
+        "social": {
+          "facebook": "repadelitasgrijalva",
+          "instagram": "repgrijalva",
+          "twitter": "rep_grijalva",
+          "youtube": "RepGrijalva",
+          "youtube_id": "UC5y_iAH0m-eMMYiZjdZKfeA"
+        },
         "state": "AZ",
         "state_name": "Arizona",
         "url": "https://grijalva.house.gov"
@@ -461,7 +473,11 @@
         "office": "1722 Longworth House Office Building",
         "party": "Republican",
         "phone": "202-225-4576",
-        "social": {},
+        "social": {
+          "facebook": "RepAbeHamadeh",
+          "instagram": "repabehamadeh",
+          "twitter": "RepAbeHamadeh"
+        },
         "state": "AZ",
         "state_name": "Arizona",
         "url": "https://hamadeh.house.gov"
@@ -502,7 +518,13 @@
         "office": "408 Cannon House Office Building",
         "party": "Republican",
         "phone": "202-225-3076",
-        "social": {},
+        "social": {
+          "facebook": "RepJamesGallagher",
+          "instagram": "repgallagherca1",
+          "twitter": "RepGallagherCA1",
+          "youtube": "JamesGallagher_CA01",
+          "youtube_id": "UC_QiXlmBhjwX4_1yKmMO_lw"
+        },
         "state": "CA",
         "state_name": "California",
         "url": "https://gallagher.house.gov/"
@@ -520,6 +542,7 @@
         "party": "Democrat",
         "phone": "202-225-2095",
         "social": {
+          "bluesky": "repmarkdesaulnier.bsky.social",
           "facebook": "RepMarkDeSaulnier",
           "instagram": "repdesaulnier",
           "twitter": "RepDeSaulnier",
@@ -565,6 +588,7 @@
         "party": "Democrat",
         "phone": "202-225-2661",
         "social": {
+          "bluesky": "replsimon.bsky.social",
           "facebook": "RepLSimon",
           "instagram": "RepLSimon",
           "twitter": "RepLSimon"
@@ -624,11 +648,12 @@
         "party": "Democrat",
         "phone": "202-225-3531",
         "social": {
+          "bluesky": "kevinmullin.house.gov",
           "facebook": "CongressmanKevinMullin",
           "instagram": "repkevinmullin",
           "twitter": "RepKevinMullin",
           "twitter_id": "1610411994888409088",
-          "youtube": "UCAenuXjUZagZyD4HQL7_2ZA"
+          "youtube_id": "UCAenuXjUZagZyD4HQL7_2ZA"
         },
         "state": "CA",
         "state_name": "California",
@@ -647,6 +672,7 @@
         "party": "Democrat",
         "phone": "202-225-8104",
         "social": {
+          "bluesky": "liccardo.house.gov",
           "instagram": "repliccardo",
           "twitter": "repliccardo"
         },
@@ -713,6 +739,7 @@
         "party": "Democrat",
         "phone": "202-225-2861",
         "social": {
+          "bluesky": "usrepjimmypanetta.bsky.social",
           "facebook": "RepJimmyPanetta",
           "instagram": "repjimmypanetta",
           "twitter": "RepJimmyPanetta",
@@ -736,8 +763,10 @@
         "party": "Democrat",
         "phone": "202-225-5161",
         "social": {
+          "bluesky": "rephuffman.bsky.social",
           "facebook": "RepHuffman",
           "instagram": "rephuffman",
+          "threads": "rephuffman",
           "twitter": "RepHuffman",
           "twitter_id": "1071102246",
           "youtube": "rephuffman",
@@ -780,6 +809,7 @@
         "party": "Democrat",
         "phone": "202-225-3341",
         "social": {
+          "bluesky": "repjimcosta.bsky.social",
           "facebook": "RepJimCosta",
           "twitter": "RepJimCosta",
           "twitter_id": "245451804",
@@ -844,6 +874,7 @@
         "party": "Democrat",
         "phone": "202-225-3601",
         "social": {
+          "bluesky": "carbajal.house.gov",
           "facebook": "repsaludcarbajal",
           "instagram": "repcarbajal",
           "twitter": "RepCarbajal",
@@ -867,7 +898,8 @@
         "party": "Democrat",
         "phone": "202-225-5330",
         "social": {
-          "facebook": "CongressmanRaulRuizMD",
+          "bluesky": "repraulruizmd.bsky.social",
+          "facebook": "repraulruizmd",
           "twitter": "RepRaulRuizMD",
           "twitter_id": "1089859058",
           "youtube": "repraulruiz",
@@ -890,11 +922,12 @@
         "party": "Democrat",
         "phone": "202-225-5811",
         "social": {
-          "facebook": "RepJuliaBrownley",
+          "bluesky": "juliabrownley.house.gov",
+          "facebook": "repbrownley",
           "instagram": "RepBrownley",
           "twitter": "RepBrownley",
           "twitter_id": "1243902714",
-          "youtube": "RepJuliaBrownley",
+          "youtube": "RepBrownley",
           "youtube_id": "UCFrC4Ouk5R6xQztS9PZin_A"
         },
         "state": "CA",
@@ -935,6 +968,7 @@
         "party": "Democrat",
         "phone": "202-225-5464",
         "social": {
+          "bluesky": "chu.house.gov",
           "facebook": "RepJudyChu",
           "instagram": "repjudychu",
           "twitter": "RepJudyChu",
@@ -983,7 +1017,7 @@
           "facebook": "100089382125341",
           "twitter": "RepKiley",
           "twitter_id": "1610356961475809280",
-          "youtube": "@repkevinkiley"
+          "youtube": "repkevinkiley"
         },
         "state": "CA",
         "state_name": "California",
@@ -1002,8 +1036,10 @@
         "party": "Democrat",
         "phone": "202-225-4176",
         "social": {
+          "bluesky": "friedman.house.gov",
           "facebook": "RepLauraFriedman",
           "instagram": "RepLauraFriedman",
+          "threads": "replaurafriedman",
           "twitter": "RepFriedmanCA"
         },
         "state": "CA",
@@ -1023,6 +1059,7 @@
         "party": "Democrat",
         "phone": "202-225-5256",
         "social": {
+          "bluesky": "cisneros.house.gov",
           "facebook": "RepGilCisneros",
           "instagram": "repgilcisneros"
         },
@@ -1043,11 +1080,12 @@
         "party": "Democrat",
         "phone": "202-225-5911",
         "social": {
-          "facebook": "63158229861",
+          "bluesky": "repbradsherman.bsky.social",
+          "facebook": "congressmanbradsherman",
           "instagram": "congressmansherman",
           "twitter": "BradSherman",
           "twitter_id": "30216513",
-          "youtube": "shermanca27",
+          "youtube": "CongressmanBradShermanCA",
           "youtube_id": "UCPisrz6-SLwVy2l9Mcy8kug"
         },
         "state": "CA",
@@ -1067,6 +1105,7 @@
         "party": "Democrat",
         "phone": "202-225-3201",
         "social": {
+          "bluesky": "reppeteaguilar.bsky.social",
           "facebook": "reppeteaguilar",
           "twitter": "RepPeteAguilar",
           "twitter_id": "3018670151",
@@ -1090,10 +1129,13 @@
         "phone": "202-225-6235",
         "social": {
           "facebook": "RepJimmyGomez",
+          "flickr": "194951547@N06",
           "instagram": "repjimmygomez",
+          "mastodon": "@RepJimmyGomez@mastodon.social",
+          "tiktok": "thejimmygomez",
           "twitter": "RepJimmyGomez",
           "twitter_id": "2371339658",
-          "youtube": "UCOmm091WM6D01xTdzsWNvbQ"
+          "youtube_id": "UCOmm091WM6D01xTdzsWNvbQ"
         },
         "state": "CA",
         "state_name": "California",
@@ -1112,6 +1154,7 @@
         "party": "Democrat",
         "phone": "202-225-6161",
         "social": {
+          "bluesky": "normajtorrres.bsky.social",
           "facebook": "RepNormaTorres",
           "instagram": "repnormatorres",
           "mastodon": "@repnormatorres@mstdn.social",
@@ -1138,6 +1181,7 @@
         "social": {
           "facebook": "RepTedLieu",
           "instagram": "RepTedLieu",
+          "mastodon": "@tedlieu@fosstodon.org",
           "twitter": "RepTedLieu",
           "twitter_id": "3044993235",
           "youtube_id": "UC9qcJxTqfDNBnVul1IojlFg"
@@ -1159,8 +1203,10 @@
         "party": "Democrat",
         "phone": "202-225-7084",
         "social": {
+          "bluesky": "kamlager-dove.house.gov",
           "facebook": "RepKamlagerDove",
           "instagram": "rep_kamlagerdove",
+          "threads": "rep_kamlagerdove",
           "twitter": "RepKamlagerDove"
         },
         "state": "CA",
@@ -1180,11 +1226,12 @@
         "party": "Democrat",
         "phone": "202-225-6676",
         "social": {
-          "facebook": "CongresswomanLindaSanchez",
+          "bluesky": "replindasanchez.bsky.social",
+          "facebook": "replindasanchez",
           "instagram": "replindasanchez",
           "twitter": "RepLindaSanchez",
           "twitter_id": "312134473",
-          "youtube": "LindaTSanchez",
+          "youtube": "RepLindaSanchez",
           "youtube_id": "UCu1K6uHxjMgj2mvzM7O9-ow"
         },
         "state": "CA",
@@ -1204,6 +1251,7 @@
         "party": "Democrat",
         "phone": "202-225-2305",
         "social": {
+          "bluesky": "repmarktakano.bsky.social",
           "facebook": "RepMarkTakano",
           "instagram": "repmarktakano",
           "twitter": "RepMarkTakano",
@@ -1230,6 +1278,7 @@
         "social": {
           "facebook": "RepMikeThompson",
           "mastodon": "@repthompson@mastodon.social",
+          "tiktok": "rep.mikethompson",
           "twitter": "RepThompson",
           "twitter_id": "303861808",
           "youtube": "CongressmanMThompson",
@@ -1256,7 +1305,7 @@
           "instagram": "repyoungkim",
           "twitter": "RepYoungKim",
           "twitter_id": "1344677401465397249",
-          "youtube": "@RepYoungKim"
+          "youtube": "RepYoungKim"
         },
         "state": "CA",
         "state_name": "California",
@@ -1275,7 +1324,8 @@
         "party": "Republican",
         "phone": "202-225-1986",
         "social": {
-          "facebook": "70063393423",
+          "facebook": "repkencalvert",
+          "flickr": "repkencalvert",
           "instagram": "repkencalvert",
           "twitter": "KenCalvert",
           "twitter_id": "22545491",
@@ -1345,8 +1395,10 @@
         "party": "Democrat",
         "phone": "202-225-8220",
         "social": {
+          "bluesky": "repbarragan.bsky.social",
           "facebook": "CongresswomanBarragan",
           "instagram": "repbarragan",
+          "mastodon": "@RepBarragan@mastodon.world",
           "twitter": "RepBarragan",
           "twitter_id": "816833925456789505"
         },
@@ -1366,7 +1418,11 @@
         "office": "1127 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-2415",
-        "social": {},
+        "social": {
+          "facebook": "CongressmanTran",
+          "instagram": "repderektran",
+          "twitter": "RepDerekTranCA"
+        },
         "state": "CA",
         "state_name": "California",
         "url": "https://tran.house.gov"
@@ -1406,7 +1462,13 @@
         "office": "1034 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-5611",
-        "social": {},
+        "social": {
+          "bluesky": "congressmin.bsky.social",
+          "facebook": "thecongressmin",
+          "instagram": "repdavemin",
+          "threads": "repdavemin",
+          "twitter": "CongressMin"
+        },
         "state": "CA",
         "state_name": "California",
         "url": "https://min.house.gov"
@@ -1445,11 +1507,12 @@
         "party": "Democrat",
         "phone": "202-225-3906",
         "social": {
+          "bluesky": "levin.house.gov",
           "facebook": "RepMikeLevin",
           "instagram": "RepMikeLevin",
           "twitter": "RepMikeLevin",
           "twitter_id": "1072134139560620033",
-          "youtube": "UCYFDRohyZgoPy5rXOaVZO-A"
+          "youtube_id": "UCYFDRohyZgoPy5rXOaVZO-A"
         },
         "state": "CA",
         "state_name": "California",
@@ -1492,10 +1555,12 @@
         "party": "Democrat",
         "phone": "202-225-0508",
         "social": {
+          "bluesky": "repscottpeters.bsky.social",
           "facebook": "RepScottPeters",
           "instagram": "repscottpeters",
           "twitter": "RepScottPeters",
           "twitter_id": "1135486501",
+          "youtube": "repscottpeters",
           "youtube_id": "UCQK77QJxW7Xr-S3zqeMd-0g"
         },
         "state": "CA",
@@ -1515,8 +1580,10 @@
         "party": "Democrat",
         "phone": "202-225-2040",
         "social": {
+          "bluesky": "sarajacobs.house.gov",
           "facebook": "RepSaraJacobs",
           "instagram": "repsarajacobs",
+          "mastodon": "@RepSaraJacobs@mastodon.social",
           "twitter": "RepSaraJacobs",
           "twitter_id": "1345103905869455361"
         },
@@ -1537,6 +1604,7 @@
         "party": "Democrat",
         "phone": "202-225-8045",
         "social": {
+          "bluesky": "vargas.house.gov",
           "facebook": "RepJuanVargas",
           "instagram": "repjuanvargas",
           "twitter": "RepJuanVargas",
@@ -1561,8 +1629,10 @@
         "party": "Democrat",
         "phone": "202-225-5716",
         "social": {
+          "bluesky": "bera.house.gov",
           "facebook": "RepAmiBera",
           "instagram": "repbera",
+          "threads": "repbera",
           "twitter": "RepBera",
           "twitter_id": "950783972",
           "youtube": "repamibera",
@@ -1585,8 +1655,10 @@
         "party": "Democrat",
         "phone": "202-225-7163",
         "social": {
+          "bluesky": "dorismatsui.bsky.social",
           "facebook": "doris.matsui",
           "instagram": "repdorismatsui",
+          "linkedin": "dorismatsui",
           "twitter": "DorisMatsui",
           "twitter_id": "38254095",
           "youtube": "RepDorisMatsui",
@@ -1609,6 +1681,7 @@
         "party": "Democrat",
         "phone": "202-225-1880",
         "social": {
+          "bluesky": "repgaramendi.bsky.social",
           "facebook": "repgaramendi",
           "instagram": "repgaramendi",
           "twitter": "RepGaramendi",
@@ -1653,7 +1726,8 @@
         "party": "Democrat",
         "phone": "202-225-4431",
         "social": {
-          "facebook": "DianaDeGette",
+          "bluesky": "degette.house.gov",
+          "facebook": "repdianadegette",
           "twitter": "RepDianaDeGette",
           "twitter_id": "28599820",
           "youtube": "RepDianaDeGette",
@@ -1676,7 +1750,9 @@
         "party": "Democrat",
         "phone": "202-225-2161",
         "social": {
+          "bluesky": "neguse.house.gov",
           "facebook": "RepJoeNeguse",
+          "threads": "repjoeneguse",
           "twitter": "RepJoeNeguse",
           "twitter_id": "1078749802765139968"
         },
@@ -1700,7 +1776,8 @@
           "facebook": "61571570223582",
           "instagram": "repjeffhurd",
           "twitter": "RepJeffHurd",
-          "youtube": "@RepJeffHurd03"
+          "youtube": "RepJeffHurd",
+          "youtube_id": "UCl3D5lROZVY4-ZAKqomTX9Q"
         },
         "state": "CO",
         "state_name": "Colorado",
@@ -1761,6 +1838,7 @@
         "party": "Democrat",
         "phone": "202-225-7882",
         "social": {
+          "bluesky": "crow.house.gov",
           "facebook": "RepJasonCrow",
           "twitter": "RepJasonCrow",
           "twitter_id": "1080191866509901826"
@@ -1782,6 +1860,7 @@
         "party": "Democrat",
         "phone": "202-225-2645",
         "social": {
+          "bluesky": "pettersen.house.gov",
           "facebook": "repbrittanypettersen",
           "instagram": "reppettersen",
           "twitter": "reppettersen"
@@ -1848,11 +1927,12 @@
         "party": "Democrat",
         "phone": "202-225-2076",
         "social": {
-          "facebook": "joecourtney",
+          "bluesky": "repjoecourtney.bsky.social",
+          "facebook": "repjoecourtney",
           "instagram": "repjoecourtney",
           "twitter": "RepJoeCourtney",
           "twitter_id": "85396297",
-          "youtube": "repcourtney",
+          "youtube": "RepCourtneyCT2",
           "youtube_id": "UCGVIfe1T2hO1Lx7ap5Wkv1w"
         },
         "state": "CT",
@@ -1895,11 +1975,12 @@
         "party": "Democrat",
         "phone": "202-225-5541",
         "social": {
-          "facebook": "CongressmanJimHimes",
+          "facebook": "repjimhimes",
           "instagram": "repjimhimes",
           "mastodon": "@RepJimHimes@mastodon.social",
+          "substack": "repjimhimes",
           "twitter": "jahimes",
-          "youtube": "congressmanhimes",
+          "youtube": "RepJimHimes",
           "youtube_id": "UCCeB6czh6nhCHxOMCk_V4yA"
         },
         "state": "CT",
@@ -1919,11 +2000,12 @@
         "party": "Democrat",
         "phone": "202-225-4476",
         "social": {
+          "bluesky": "repjahanahayes.bsky.social",
           "facebook": "RepJahanaHayes",
           "instagram": "repjahanahayes",
           "twitter": "RepJahanaHayes",
           "twitter_id": "1082086081238102018",
-          "youtube": "UCXngpVME5LZjcdXxZQxSDQA"
+          "youtube_id": "UCXngpVME5LZjcdXxZQxSDQA"
         },
         "state": "CT",
         "state_name": "Connecticut",
@@ -1967,6 +2049,7 @@
         "party": "Democrat",
         "phone": "202-225-4165",
         "social": {
+          "bluesky": "mcbride.house.gov",
           "facebook": "CongresswomanSarahMcBride",
           "instagram": "congresswomansarahmcbride"
         },
@@ -1986,7 +2069,11 @@
         "office": "2021 Rayburn House Office Building",
         "party": "Republican",
         "phone": "202-225-4136",
-        "social": {},
+        "social": {
+          "facebook": "61577293801543",
+          "instagram": "patronisfl",
+          "twitter": "PatronisFL"
+        },
         "state": "FL",
         "state_name": "Florida",
         "url": "https://patronis.house.gov"
@@ -2004,8 +2091,10 @@
         "party": "Democrat",
         "phone": "202-225-2176",
         "social": {
+          "bluesky": "frost.house.gov",
           "facebook": "RepMaxwellFrost",
           "instagram": "RepMaxwellFrost",
+          "threads": "repmaxwellfrost",
           "twitter": "RepMaxwellFrost",
           "twitter_id": "1608494113174822925"
         },
@@ -2076,7 +2165,7 @@
           "instagram": "repluna",
           "twitter": "RepLuna",
           "twitter_id": "1610230835289923584",
-          "youtube": "@RepLuna"
+          "youtube": "RepLuna"
         },
         "state": "FL",
         "state_name": "Florida",
@@ -2095,6 +2184,7 @@
         "party": "Democrat",
         "phone": "202-225-3376",
         "social": {
+          "bluesky": "usrepkathycastor.bsky.social",
           "facebook": "USRepKathyCastor",
           "instagram": "usrepkathycastor",
           "twitter": "USRepKCastor",
@@ -2144,6 +2234,7 @@
           "facebook": "CongressmanBuchanan",
           "instagram": "repvern",
           "instagram_id": 344865327,
+          "linkedin": "vern-buchanan",
           "twitter": "VernBuchanan",
           "twitter_id": "20467163",
           "youtube": "vernbuchanan",
@@ -2170,7 +2261,7 @@
           "instagram": "repgregsteube",
           "twitter": "RepGregSteube",
           "twitter_id": "1083125649609506816",
-          "youtube": "@RepGregSteube"
+          "youtube": "RepGregSteube"
         },
         "state": "FL",
         "state_name": "Florida",
@@ -2193,7 +2284,7 @@
           "instagram": "RepFranklin",
           "twitter": "RepFranklin",
           "twitter_id": "1343664721384398849",
-          "youtube": "@RepFranklin"
+          "youtube": "RepFranklin"
         },
         "state": "FL",
         "state_name": "Florida",
@@ -2212,10 +2303,10 @@
         "party": "Republican",
         "phone": "202-225-2536",
         "social": {
-          "instagram": "byrondonalds",
+          "instagram": "repdonaldspress",
           "twitter": "RepDonaldsPress",
           "twitter_id": "1343968646050283522",
-          "youtube": "UCjy0W7sksMz37IYY27tAZNQ"
+          "youtube_id": "UCjy0W7sksMz37IYY27tAZNQ"
         },
         "state": "FL",
         "state_name": "Florida",
@@ -2279,6 +2370,7 @@
         "party": "Democrat",
         "phone": "202-225-9890",
         "social": {
+          "bluesky": "frankel.house.gov",
           "facebook": "RepLoisFrankel",
           "instagram": "reploisfrankel",
           "twitter": "RepLoisFrankel",
@@ -2307,7 +2399,7 @@
           "instagram": "repmoskowitz",
           "twitter": "RepMoskowitz",
           "twitter_id": "1610009027743830018",
-          "youtube": "@RepMoskowitz"
+          "youtube": "RepMoskowitz"
         },
         "state": "FL",
         "state_name": "Florida",
@@ -2326,6 +2418,7 @@
         "party": "Democrat",
         "phone": "202-225-4506",
         "social": {
+          "bluesky": "repwilson.bsky.social",
           "facebook": "RepWilson",
           "instagram": "repwilson",
           "twitter": "RepWilson",
@@ -2351,7 +2444,7 @@
         "phone": "202-225-7931",
         "social": {
           "facebook": "RepDWS",
-          "instagram": "RepDWSTweets",
+          "instagram": "repdws",
           "twitter": "RepDWStweets",
           "twitter_id": "1140648348",
           "youtube": "RepWassermanSchultz",
@@ -2509,7 +2602,13 @@
         "office": "244 Cannon House Office Building",
         "party": "Republican",
         "phone": "202-225-2706",
-        "social": {},
+        "social": {
+          "facebook": "CongressmanRandyFine",
+          "instagram": "repfine",
+          "twitter": "RepFine",
+          "youtube": "RepFine",
+          "youtube_id": "UCEInpAi7hRegTWY-K66-h6w"
+        },
         "state": "FL",
         "state_name": "Florida",
         "url": "https://fine.house.gov"
@@ -2639,6 +2738,7 @@
           "instagram": "RepLoudermilk",
           "twitter": "RepLoudermilk",
           "twitter_id": "2914163523",
+          "youtube": "rep.barryloudermilk2718",
           "youtube_id": "UC2Kfw8fjca8k3w3KpzL5tNg"
         },
         "state": "GA",
@@ -2681,7 +2781,11 @@
         "office": "468 Cannon House Office Building",
         "party": "Democrat",
         "phone": "202-225-2939",
-        "social": {},
+        "social": {
+          "bluesky": "congressmanblair.bsky.social",
+          "instagram": "congressmanblair",
+          "twitter": "repevertonblair"
+        },
         "state": "GA",
         "state_name": "Georgia",
         "url": "https://blair.house.gov/"
@@ -2698,7 +2802,11 @@
         "office": "2201 Rayburn House Office Building",
         "party": "Republican",
         "phone": "202-225-5211",
-        "social": {},
+        "social": {
+          "facebook": "61570681866170",
+          "instagram": "repclayfuller",
+          "twitter": "RepClayFuller"
+        },
         "state": "GA",
         "state_name": "Georgia",
         "url": "https://fuller.house.gov"
@@ -2716,6 +2824,7 @@
         "party": "Democrat",
         "phone": "202-225-3631",
         "social": {
+          "bluesky": "bishop.house.gov",
           "facebook": "sanfordbishop",
           "twitter": "SanfordBishop",
           "twitter_id": "249410485",
@@ -2760,8 +2869,10 @@
         "party": "Democrat",
         "phone": "202-225-1605",
         "social": {
-          "facebook": "115356957005",
+          "bluesky": "hankjohnson.house.gov",
+          "facebook": "rephankjohnson",
           "instagram": "rephankjohnson",
+          "threads": "rephankjohnson",
           "twitter": "RepHankJohnson",
           "twitter_id": "24745957",
           "youtube": "RepHankJohnson",
@@ -2784,6 +2895,7 @@
         "party": "Democrat",
         "phone": "202-225-3801",
         "social": {
+          "bluesky": "repnikema.bsky.social",
           "facebook": "RepNikemaWilliams",
           "instagram": "repnikema",
           "twitter": "RepNikema",
@@ -2806,6 +2918,7 @@
         "party": "Democrat",
         "phone": "202-225-4501",
         "social": {
+          "bluesky": "mcbath.house.gov",
           "facebook": "RepLucyMcBath",
           "instagram": "replucymcbath",
           "twitter": "RepLucyMcBath",
@@ -2877,7 +2990,7 @@
           "instagram": "repclyde",
           "twitter": "Rep_Clyde",
           "twitter_id": "1357017361568694274",
-          "youtube": "UC-o-UOnLuu8pZxZpShG4s7A"
+          "youtube_id": "UC-o-UOnLuu8pZxZpShG4s7A"
         },
         "state": "GA",
         "state_name": "Georgia",
@@ -2940,11 +3053,12 @@
         "party": "Democrat",
         "phone": "202-225-4906",
         "social": {
+          "bluesky": "tokuda.house.gov",
           "facebook": "RepJillTokuda",
           "instagram": "repjilltokuda",
           "twitter": "RepJillTokuda",
           "twitter_id": "1610730477563805699",
-          "youtube": "UCBXwZrEZWQiSXebInVuYuvw"
+          "youtube_id": "UCBXwZrEZWQiSXebInVuYuvw"
         },
         "state": "HI",
         "state_name": "Hawaii",
@@ -3009,7 +3123,7 @@
           "instagram": "repzachnunn",
           "twitter": "ZachNunn",
           "twitter_id": "1610323831809363971",
-          "youtube": "UCHcM0qd2GQ2CbOHSGZ06rrA"
+          "youtube_id": "UCHcM0qd2GQ2CbOHSGZ06rrA"
         },
         "state": "IA",
         "state_name": "Iowa",
@@ -3053,7 +3167,8 @@
           "instagram": "RepRussFulcher",
           "twitter": "RepRussFulcher",
           "twitter_id": "1078741899572240384",
-          "youtube": "UCx2AS0O5frzPB8D6TqJ3Mqg"
+          "youtube": "RepRussFulcher",
+          "youtube_id": "UCx2AS0O5frzPB8D6TqJ3Mqg"
         },
         "state": "ID",
         "state_name": "Idaho",
@@ -3074,6 +3189,7 @@
         "social": {
           "facebook": "96007744606",
           "instagram": "congressmanmikesimpson",
+          "rumble": "congressmanmikesimpson",
           "twitter": "CongMikeSimpson",
           "twitter_id": "76132891",
           "youtube": "CongMikeSimpson",
@@ -3096,6 +3212,7 @@
         "party": "Democrat",
         "phone": "202-225-4372",
         "social": {
+          "bluesky": "jonathanjackson.house.gov",
           "facebook": "repjackson",
           "instagram": "repjackson"
         },
@@ -3139,6 +3256,7 @@
         "party": "Democrat",
         "phone": "202-225-3515",
         "social": {
+          "bluesky": "repbillfoster.bsky.social",
           "facebook": "CongressmanBillFoster",
           "twitter": "RepBillFoster",
           "twitter_id": "1080509366",
@@ -3165,7 +3283,7 @@
           "facebook": "RepBost",
           "twitter": "RepBost",
           "twitter_id": "2964877294",
-          "youtube_id": "UCYA1psY06vSf3QadHuCrmjQ"
+          "youtube_id": "UCxgLCZzKuY7g_8-Iu1PSlPQ"
         },
         "state": "IL",
         "state_name": "Illinois",
@@ -3188,7 +3306,7 @@
           "instagram": "repnikki",
           "twitter": "RepNikkiB",
           "twitter_id": "1603476713995911168",
-          "youtube": "UCp0Ykb-qUGx3ekTH9MIEK-w"
+          "youtube_id": "UCp0Ykb-qUGx3ekTH9MIEK-w"
         },
         "state": "IL",
         "state_name": "Illinois",
@@ -3207,6 +3325,7 @@
         "party": "Democrat",
         "phone": "202-225-2976",
         "social": {
+          "bluesky": "underwood.house.gov",
           "twitter": "RepUnderwood",
           "twitter_id": "1080539438508400642"
         },
@@ -3270,6 +3389,7 @@
         "party": "Democrat",
         "phone": "202-225-5905",
         "social": {
+          "bluesky": "repericsorensen.bsky.social",
           "instagram": "repericsorensen",
           "twitter": "RepEricSorensen",
           "twitter_id": "1611441794704674828"
@@ -3291,6 +3411,7 @@
         "party": "Democrat",
         "phone": "202-225-0773",
         "social": {
+          "bluesky": "robinkelly.house.gov",
           "facebook": "reprobinkelly",
           "instagram": "reprobinkelly",
           "twitter": "RepRobinKelly",
@@ -3314,6 +3435,7 @@
         "party": "Democrat",
         "phone": "202-225-5701",
         "social": {
+          "bluesky": "ramirez.house.gov",
           "facebook": "Repdeliaramirez",
           "instagram": "repdeliaramirez",
           "twitter": "repdeliaramirez"
@@ -3335,6 +3457,7 @@
         "party": "Democrat",
         "phone": "202-225-8203",
         "social": {
+          "bluesky": "chuygarcia.house.gov",
           "facebook": "RepChuyGarcia",
           "twitter": "RepChuyGarcia",
           "twitter_id": "1082427779583541248"
@@ -3359,6 +3482,7 @@
           "facebook": "repmikequigley",
           "instagram": "repmikequigley",
           "instagram_id": 1403659583,
+          "tiktok": "repmikequigley",
           "twitter": "RepMikeQuigley",
           "twitter_id": "56864092",
           "youtube": "RepMikeQuigley",
@@ -3381,6 +3505,7 @@
         "party": "Democrat",
         "phone": "202-225-4561",
         "social": {
+          "bluesky": "casten.house.gov",
           "facebook": "RepSeanCasten",
           "instagram": "repseancasten",
           "mastodon": "@RepCasten@mastodon.social",
@@ -3404,11 +3529,10 @@
         "party": "Democrat",
         "phone": "202-225-5006",
         "social": {
-          "facebook": "CongressmanDKDavis",
+          "facebook": "officialrepdannydavis",
           "twitter": "RepDannyDavis",
           "twitter_id": "789244177",
-          "youtube": "dannykdavis07",
-          "youtube_id": "UCdhrT09_XMr31tuI8OcKsjQ"
+          "youtube_id": "UCj7w8NnoxbCuB1VYKjjod_g"
         },
         "state": "IL",
         "state_name": "Illinois",
@@ -3450,6 +3574,7 @@
         "phone": "202-225-2111",
         "social": {
           "facebook": "janschakowsky",
+          "flickr": "janschakowsky",
           "instagram": "JanSchakowsky",
           "twitter": "JanSchakowsky",
           "twitter_id": "24195214",
@@ -3539,7 +3664,7 @@
           "facebook": "RepJimBaird",
           "twitter": "RepJimBaird",
           "twitter_id": "1086316494450032640",
-          "youtube": "UCAe6fGhotC9J9tR_QONYzFA"
+          "youtube_id": "UCAe6fGhotC9J9tR_QONYzFA"
         },
         "state": "IN",
         "state_name": "Indiana",
@@ -3600,6 +3725,7 @@
         "party": "Democrat",
         "phone": "202-225-4011",
         "social": {
+          "bluesky": "carson.house.gov",
           "facebook": "CongressmanAndreCarson",
           "instagram": "repandrecarson",
           "twitter": "RepAndreCarson",
@@ -3917,7 +4043,9 @@
         "party": "Democrat",
         "phone": "202-225-6636",
         "social": {
+          "bluesky": "reptroycarter.bsky.social",
           "facebook": "RepTroyCarter",
+          "mastodon": "@reptroycarter@mastodon.social",
           "twitter": "RepTroyCarter",
           "twitter_id": "1352760304271241218"
         },
@@ -4004,7 +4132,8 @@
         "party": "Democrat",
         "phone": "202-225-3901",
         "social": {
-          "facebook": "Congressman-Cleo-Fields",
+          "bluesky": "repfields.bsky.social",
+          "facebook": "61569937980769",
           "instagram": "repcleofields_",
           "twitter": "repfields"
         },
@@ -4025,6 +4154,7 @@
         "party": "Democrat",
         "phone": "202-225-5601",
         "social": {
+          "bluesky": "neal.house.gov",
           "facebook": "reprichardneal",
           "twitter": "RepRichardNeal",
           "twitter_id": "442824717",
@@ -4048,8 +4178,10 @@
         "party": "Democrat",
         "phone": "202-225-6101",
         "social": {
+          "bluesky": "repmcgovern.bsky.social",
           "facebook": "RepJimMcGovern",
           "instagram": "repmcgovern",
+          "medium": "RepMcGovern",
           "twitter": "RepMcGovern",
           "twitter_id": "242426145",
           "youtube": "repjimmcgovern",
@@ -4072,12 +4204,13 @@
         "party": "Democrat",
         "phone": "202-225-3411",
         "social": {
+          "bluesky": "trahan.house.gov",
           "facebook": "reploritrahan",
           "instagram": "reploritrahan",
           "mastodon": "@RepLoriTrahan@mastodon.social",
           "twitter": "RepLoriTrahan",
           "twitter_id": "1079802482640019456",
-          "youtube": "UCsRXg0BmoS4Rkjz-pqX1PmQ"
+          "youtube_id": "UCsRXg0BmoS4Rkjz-pqX1PmQ"
         },
         "state": "MA",
         "state_name": "Massachusetts",
@@ -4096,6 +4229,7 @@
         "party": "Democrat",
         "phone": "202-225-5931",
         "social": {
+          "bluesky": "repauchincloss.bsky.social",
           "facebook": "RepAuchincloss",
           "twitter": "RepAuchincloss",
           "twitter_id": "1330278736554582016",
@@ -4118,8 +4252,10 @@
         "party": "Democrat",
         "phone": "202-225-2836",
         "social": {
-          "facebook": "CongresswomanClark",
+          "bluesky": "whipkclark.bsky.social",
+          "facebook": "repkclark",
           "instagram": "repkclark",
+          "threads": "repkclark",
           "twitter": "RepKClark",
           "twitter_id": "2293131060",
           "youtube_id": "UCgaI52w7QKI8LtkSeCCmSuw"
@@ -4141,8 +4277,10 @@
         "party": "Democrat",
         "phone": "202-225-8020",
         "social": {
-          "facebook": "CongressmanSethMoulton",
+          "bluesky": "moulton.house.gov",
+          "facebook": "repmoulton",
           "instagram": "repmoulton",
+          "threads": "repmoulton",
           "twitter": "RepMoulton",
           "twitter_id": "3091316093",
           "youtube_id": "UC5w5qn7nj5Ljy69LTV7a_fQ"
@@ -4164,11 +4302,12 @@
         "party": "Democrat",
         "phone": "202-225-5111",
         "social": {
+          "bluesky": "pressley.house.gov",
           "facebook": "RepAyannaPressley",
           "instagram": "RepAyannaPressley",
           "twitter": "RepPressley",
           "twitter_id": "1080584229510172678",
-          "youtube": "UCkhjut8oXdxN7HGg5eRT9Fw"
+          "youtube_id": "UCkhjut8oXdxN7HGg5eRT9Fw"
         },
         "state": "MA",
         "state_name": "Massachusetts",
@@ -4187,11 +4326,12 @@
         "party": "Democrat",
         "phone": "202-225-8273",
         "social": {
+          "bluesky": "lynch.house.gov",
           "facebook": "repstephenlynch",
           "instagram": "repstephenlynch",
           "twitter": "RepStephenLynch",
           "twitter_id": "310310133",
-          "youtube": "RepLynch",
+          "youtube": "CongressmanStephenLynch",
           "youtube_id": "UCxL4zG0YWqC5XTO4af_FOgw"
         },
         "state": "MA",
@@ -4211,7 +4351,8 @@
         "party": "Democrat",
         "phone": "202-225-3111",
         "social": {
-          "facebook": "Congressman.Keating",
+          "bluesky": "keating.house.gov",
+          "facebook": "usrepkeating",
           "twitter": "USRepKeating",
           "twitter_id": "232992031",
           "youtube": "RepBillKeating",
@@ -4257,6 +4398,7 @@
         "party": "Democrat",
         "phone": "202-225-3061",
         "social": {
+          "bluesky": "repjohnnyo.bsky.social",
           "instagram": "repjohnnyo",
           "twitter": "RepJohnnyO"
         },
@@ -4277,6 +4419,7 @@
         "party": "Democrat",
         "phone": "202-225-4016",
         "social": {
+          "bluesky": "elfreth.house.gov",
           "facebook": "RepSarahElfreth",
           "instagram": "RepSarahElfreth",
           "twitter": "repsarahelfreth"
@@ -4345,6 +4488,7 @@
         "party": "Democrat",
         "phone": "202-225-2721",
         "social": {
+          "bluesky": "repaprildelaney.bsky.social",
           "facebook": "RepAprilDelaney",
           "instagram": "repaprildelaney",
           "twitter": "RepAprilDelaney"
@@ -4366,11 +4510,12 @@
         "party": "Democrat",
         "phone": "202-225-4741",
         "social": {
+          "bluesky": "repkweisimfume.bsky.social",
           "facebook": "RepKweisiMfume",
           "instagram": "repkweisimfume",
           "twitter": "RepKweisiMfume",
           "twitter_id": "1276209702322438148",
-          "youtube": "UCbE6PJy-4U0DxosEW2TBQRA"
+          "youtube_id": "UCbE6PJy-4U0DxosEW2TBQRA"
         },
         "state": "MD",
         "state_name": "Maryland",
@@ -4389,10 +4534,13 @@
         "party": "Democrat",
         "phone": "202-225-5341",
         "social": {
+          "bluesky": "raskin.house.gov",
           "facebook": "repraskin",
           "instagram": "repraskin",
+          "threads": "repraskin",
           "twitter": "RepRaskin",
           "twitter_id": "806906355214852096",
+          "youtube": "RepRaskin",
           "youtube_id": "UChxDE6vho5BfBTOqiBsDmKg"
         },
         "state": "MD",
@@ -4412,7 +4560,8 @@
         "party": "Democrat",
         "phone": "202-225-6116",
         "social": {
-          "facebook": "ChelliePingree",
+          "bluesky": "pingree.house.gov",
+          "facebook": "91529332807",
           "instagram": "chelliepingree",
           "mastodon": "@chelliepingree@mastodon.social",
           "twitter": "ChelliePingree",
@@ -4461,7 +4610,8 @@
           "instagram": "RepJackBergman",
           "twitter": "RepJackBergman",
           "twitter_id": "815241612154417152",
-          "youtube": "RepJackBergman"
+          "youtube": "RepBergman",
+          "youtube_id": "UCEGDaO6kZAVxnf77jOkVbnw"
         },
         "state": "MI",
         "state_name": "Michigan",
@@ -4483,7 +4633,7 @@
           "facebook": "RepJohnJames",
           "instagram": "RepJohnJames",
           "twitter": "RepJames",
-          "youtube": "@RepJohnJames"
+          "youtube": "RepJohnJames"
         },
         "state": "MI",
         "state_name": "Michigan",
@@ -4525,9 +4675,10 @@
         "social": {
           "facebook": "RepRashida",
           "instagram": "reprashida",
+          "mastodon": "@RepRashida@mastodon.social",
           "twitter": "RepRashida",
           "twitter_id": "1079769536730140672",
-          "youtube": "UCl5GK07sD5TZIhKcsDNSExA"
+          "youtube_id": "UCl5GK07sD5TZIhKcsDNSExA"
         },
         "state": "MI",
         "state_name": "Michigan",
@@ -4546,6 +4697,7 @@
         "party": "Democrat",
         "phone": "202-225-5802",
         "social": {
+          "bluesky": "thanedar.house.gov",
           "facebook": "CongressmanShriThanedar",
           "instagram": "RepShriThanedar",
           "twitter": "RepShriThanedar",
@@ -4591,6 +4743,7 @@
         "party": "Democrat",
         "phone": "202-225-3831",
         "social": {
+          "bluesky": "scholten.house.gov",
           "facebook": "100089476625799",
           "instagram": "RepScholten",
           "twitter": "RepScholten"
@@ -4660,6 +4813,7 @@
         "party": "Democrat",
         "phone": "202-225-4071",
         "social": {
+          "bluesky": "debbiedingell.house.gov",
           "facebook": "RepDebbieDingell",
           "instagram": "repdingell",
           "twitter": "RepDebDingell",
@@ -4749,7 +4903,7 @@
           "facebook": "RepFinstad",
           "instagram": "repfinstad",
           "twitter": "RepFinstad",
-          "youtube": "@repfinstad"
+          "youtube": "repfinstad"
         },
         "state": "MN",
         "state_name": "Minnesota",
@@ -4789,8 +4943,10 @@
         "party": "Democrat",
         "phone": "202-225-2871",
         "social": {
+          "bluesky": "kellymorrisonmn.bsky.social",
           "facebook": "repkellymorrison",
-          "instagram": "kellymorrisonmn",
+          "instagram": "repkellymorrison",
+          "threads": "repkellymorrison",
           "twitter": "kellymorrisonmn"
         },
         "state": "MN",
@@ -4810,8 +4966,10 @@
         "party": "Democrat",
         "phone": "202-225-6631",
         "social": {
+          "bluesky": "mccollum.house.gov",
           "facebook": "repbettymccollum",
           "instagram": "repbettymccollum",
+          "threads": "repbettymccollum",
           "twitter": "BettyMcCollum04",
           "twitter_id": "516880804",
           "youtube": "BMcCollum04",
@@ -4834,6 +4992,7 @@
         "party": "Democrat",
         "phone": "202-225-4755",
         "social": {
+          "medium": "RepIlhanOmar",
           "twitter": "Ilhan",
           "twitter_id": "1082334352711790593"
         },
@@ -4882,7 +5041,7 @@
           "instagram": "repfischbach",
           "twitter": "RepFischbach",
           "twitter_id": "1344375287484723205",
-          "youtube": "UCAxs5zhFdAkGbkRnuC3osDw"
+          "youtube_id": "UCAxs5zhFdAkGbkRnuC3osDw"
         },
         "state": "MN",
         "state_name": "Minnesota",
@@ -4986,10 +5145,10 @@
         "party": "Republican",
         "phone": "202-225-2876",
         "social": {
-          "facebook": "100089595940547",
+          "facebook": "repmarkalford",
           "instagram": "RepMarkAlford",
           "twitter": "RepMarkAlford",
-          "youtube": "@RepAlford"
+          "youtube": "RepAlford"
         },
         "state": "MO",
         "state_name": "Missouri",
@@ -5032,7 +5191,7 @@
         "party": "Republican",
         "phone": "202-225-7041",
         "social": {
-          "facebook": "118514606128",
+          "facebook": "repsamgraves",
           "instagram": "repsamgraves",
           "twitter": "RepSamGraves",
           "twitter_id": "29766367",
@@ -5059,7 +5218,7 @@
           "instagram": "RepEricBurlison",
           "twitter": "RepEricBurlison",
           "twitter_id": "1606342594765590528",
-          "youtube": "UCuJFygzYhGiXMZHjhTQy20w"
+          "youtube_id": "UCuJFygzYhGiXMZHjhTQy20w"
         },
         "state": "MO",
         "state_name": "Missouri",
@@ -5124,6 +5283,7 @@
         "social": {
           "facebook": "reptrentkelly",
           "instagram": "reptrentkelly",
+          "rumble": "RepTrentKelly",
           "twitter": "RepTrentKelly",
           "twitter_id": "3317799825",
           "youtube_id": "UCtDrz-8tdg4ZgOAQHToSWaQ"
@@ -5150,8 +5310,8 @@
           "instagram_id": 347410575,
           "twitter": "BennieGThompson",
           "twitter_id": "82453460",
-          "youtube": "RepBennieThompson",
-          "youtube_id": "UCzt2pBxh0dI24kYrWretXRw"
+          "youtube": "RepBennieG.ThompsonMS02",
+          "youtube_id": "UCMNkCRTAs9F9wN3rMbQfwPg"
         },
         "state": "MS",
         "state_name": "Mississippi",
@@ -5195,7 +5355,7 @@
           "instagram": "repmikeezell",
           "twitter": "RepEzell",
           "twitter_id": "1602788004749344768",
-          "youtube": "UCseRXy2_n4j97lndfkQ_hAw"
+          "youtube_id": "UCseRXy2_n4j97lndfkQ_hAw"
         },
         "state": "MS",
         "state_name": "Mississippi",
@@ -5300,7 +5460,7 @@
         "social": {
           "facebook": "RepChuckEdwards",
           "instagram": "repchuckedwards",
-          "twitter": "RepEdwards",
+          "twitter": "RepChuckEdwards",
           "twitter_id": "1602748099792879616"
         },
         "state": "NC",
@@ -5321,6 +5481,7 @@
         "phone": "202-225-1510",
         "social": {
           "facebook": "CongresswomanAdams",
+          "flickr": "155529675@N03",
           "instagram": "repadams",
           "mastodon": "@RepAdams@mastodon.social",
           "twitter": "RepAdams",
@@ -5346,6 +5507,7 @@
         "social": {
           "facebook": "61571474013264",
           "instagram": "repknott",
+          "rumble": "RepKnott",
           "twitter": "RepKnott"
         },
         "state": "NC",
@@ -5386,8 +5548,10 @@
         "party": "Democrat",
         "phone": "202-225-3032",
         "social": {
+          "bluesky": "ross.house.gov",
           "facebook": "RepDeborahRoss",
           "instagram": "repdeborahross",
+          "threads": "repdeborahross",
           "twitter": "RepDeborahRoss",
           "twitter_id": "1348683154815655940"
         },
@@ -5430,11 +5594,13 @@
         "party": "Democrat",
         "phone": "202-225-1784",
         "social": {
+          "bluesky": "foushee.house.gov",
           "facebook": "RepValerieFoushee",
           "instagram": "repvaleriefoushee",
+          "threads": "repvaleriefoushee",
           "twitter": "ValerieFoushee",
           "twitter_id": "1611471154732060692",
-          "youtube": "@RepValerieFoushee"
+          "youtube": "RepValerieFoushee"
         },
         "state": "NC",
         "state_name": "North Carolina",
@@ -5454,6 +5620,7 @@
         "phone": "202-225-2071",
         "social": {
           "facebook": "RepVirginiaFoxx",
+          "flickr": "repvirginiafoxx",
           "instagram": "repvirginiafoxx",
           "twitter": "VirginiaFoxx",
           "twitter_id": "16256269",
@@ -5653,6 +5820,7 @@
         "party": "Democrat",
         "phone": "202-225-5456",
         "social": {
+          "bluesky": "repchrispappas.bsky.social",
           "twitter": "RepChrisPappas",
           "twitter_id": "1067748650485497862"
         },
@@ -5673,8 +5841,10 @@
         "party": "Democrat",
         "phone": "202-225-5206",
         "social": {
-          "facebook": "61571606604866",
+          "bluesky": "goodlander.house.gov",
+          "facebook": "repgoodlander",
           "instagram": "repgoodlander",
+          "threads": "repgoodlander",
           "twitter": "RepGoodlander"
         },
         "state": "NH",
@@ -5694,10 +5864,13 @@
         "party": "Democrat",
         "phone": "202-225-6501",
         "social": {
+          "bluesky": "norcross.house.gov",
           "facebook": "DonaldNorcrossNJ",
-          "instagram": "donald_norcross",
+          "instagram": "donaldnorcross",
+          "threads": "donaldnorcross",
           "twitter": "DonaldNorcross",
           "twitter_id": "3122099613",
+          "youtube": "donaldnorcross",
           "youtube_id": "UC7kXK_PyDiOT8YrdP0jYZHw"
         },
         "state": "NJ",
@@ -5737,7 +5910,11 @@
         "office": "1427 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-5034",
-        "social": {},
+        "social": {
+          "facebook": "repanalilia",
+          "instagram": "repanalilia",
+          "twitter": "RepAnalilia"
+        },
         "state": "NJ",
         "state_name": "New Jersey",
         "url": "https://mejia.house.gov"
@@ -5757,6 +5934,7 @@
         "social": {
           "facebook": "RepBonnie",
           "instagram": "repbonnie",
+          "mastodon": "@RepBonnie@mastodon.social",
           "twitter": "RepBonnie",
           "twitter_id": "2968451607",
           "youtube_id": "UCrxEaX0VKZKwg3930du2D5A"
@@ -5782,7 +5960,7 @@
           "instagram": "jeffvandrew",
           "twitter": "Congressman_JVD",
           "twitter_id": "1468677099594698757",
-          "youtube": "UCc5AGO_bQLeiv313Bbr35fg"
+          "youtube_id": "UCc5AGO_bQLeiv313Bbr35fg"
         },
         "state": "NJ",
         "state_name": "New Jersey",
@@ -5820,7 +5998,7 @@
         "party": "Republican",
         "phone": "202-225-3765",
         "social": {
-          "facebook": "RepChrisSmith",
+          "facebook": "371621772908416",
           "instagram": "repchrissmith",
           "youtube": "USRepChrisSmith",
           "youtube_id": "UCtCNUDo3-I1gsd_03ppDfZg"
@@ -5910,6 +6088,7 @@
         "party": "Democrat",
         "phone": "202-225-7919",
         "social": {
+          "bluesky": "menendez.house.gov",
           "facebook": "repmenendez",
           "instagram": "repmenendez",
           "twitter": "RepMenendez",
@@ -5932,9 +6111,9 @@
         "party": "Democrat",
         "phone": "202-225-5751",
         "social": {
-          "facebook": "CAOHouseofReps",
-          "instagram": "housecreativeservices",
-          "twitter": "caohouse"
+          "facebook": "congresswomannelliepou",
+          "instagram": "RepNellie",
+          "twitter": "RepNellie"
         },
         "state": "NJ",
         "state_name": "New Jersey",
@@ -5953,7 +6132,10 @@
         "party": "Democrat",
         "phone": "202-225-6316",
         "social": {
+          "bluesky": "repstansbury.bsky.social",
           "facebook": "RepStansbury",
+          "medium": "repmelaniestansbury",
+          "threads": "repstansbury",
           "twitter": "Rep_Stansbury",
           "twitter_id": "1404519992582942724"
         },
@@ -5974,6 +6156,7 @@
         "party": "Democrat",
         "phone": "202-225-2365",
         "social": {
+          "bluesky": "repgabevasquez.bsky.social",
           "facebook": "100089328694464",
           "instagram": "RepGabeVasquez",
           "twitter": "RepGabeVasquez"
@@ -5995,12 +6178,13 @@
         "party": "Democrat",
         "phone": "202-225-6190",
         "social": {
+          "bluesky": "fernandez.house.gov",
           "facebook": "RepTeresaLF",
           "instagram": "repteresalf",
           "mastodon": "@RepTeresaLF@mastodon.social",
           "twitter": "RepTeresaLF",
           "twitter_id": "1345147845926670337",
-          "youtube": "@rep.teresalegerfernandez8059"
+          "youtube": "rep.teresalegerfernandez8059"
         },
         "state": "NM",
         "state_name": "New Mexico",
@@ -6019,6 +6203,7 @@
         "party": "Democrat",
         "phone": "202-225-5965",
         "social": {
+          "bluesky": "titus.house.gov",
           "facebook": "CongresswomanTitus",
           "instagram": "dinatitusnv",
           "instagram_id": 1110185253,
@@ -6068,6 +6253,7 @@
         "party": "Democrat",
         "phone": "202-225-3252",
         "social": {
+          "bluesky": "susielee.house.gov",
           "facebook": "RepSusieLee",
           "instagram": "repsusielee",
           "twitter": "RepSusieLee",
@@ -6090,10 +6276,12 @@
         "party": "Democrat",
         "phone": "202-225-9894",
         "social": {
+          "bluesky": "repstevenhorsford.bsky.social",
           "instagram": "rephorsford",
+          "threads": "rephorsford",
           "twitter": "RepHorsford",
           "twitter_id": "389840566",
-          "youtube": "UCNEpy5bPXiyAavRzYnPlhDQ"
+          "youtube_id": "UCNEpy5bPXiyAavRzYnPlhDQ"
         },
         "state": "NV",
         "state_name": "Nevada",
@@ -6134,8 +6322,10 @@
         "party": "Democrat",
         "phone": "202-225-7944",
         "social": {
+          "bluesky": "repdangoldman.bsky.social",
           "facebook": "RepDanGoldman",
           "instagram": "repdangoldman",
+          "threads": "repdangoldman",
           "twitter": "RepDanGoldman",
           "twitter_id": "1610019555371372544"
         },
@@ -6157,7 +6347,7 @@
         "phone": "202-225-3371",
         "social": {
           "facebook": "RepNicole",
-          "twitter": "RepMalliotakis",
+          "twitter": "RepNicole",
           "twitter_id": "1344750588026900481"
         },
         "state": "NY",
@@ -6177,6 +6367,7 @@
         "party": "Democrat",
         "phone": "202-225-5635",
         "social": {
+          "bluesky": "nadler.house.gov",
           "facebook": "CongressmanNadler",
           "twitter": "RepJerryNadler",
           "twitter_id": "40302336",
@@ -6200,8 +6391,9 @@
         "party": "Democrat",
         "phone": "202-225-4365",
         "social": {
+          "bluesky": "repespaillat.bsky.social",
           "facebook": "RepEspaillat",
-          "instagram": "repadrianoespaillat",
+          "instagram": "repespaillat",
           "twitter": "RepEspaillat",
           "twitter_id": "817076257770835968",
           "youtube_id": "UCi0niBYFhEY70Dz8InbX5OQ"
@@ -6244,11 +6436,13 @@
         "party": "Democrat",
         "phone": "202-225-4361",
         "social": {
+          "bluesky": "repritchie.bsky.social",
           "facebook": "RepRitchie",
           "instagram": "repritchie",
+          "mastodon": "@RitchieTorres@universeodon.com",
           "twitter": "RepRitchie",
           "twitter_id": "1276403757224546304",
-          "youtube": "@RepRitchie"
+          "youtube": "RepRitchie"
         },
         "state": "NY",
         "state_name": "New York",
@@ -6292,7 +6486,7 @@
           "instagram": "RepMikeLawler",
           "twitter": "RepMikeLawler",
           "twitter_id": "1590372047015886853",
-          "youtube": "@RepMikeLawler"
+          "youtube": "RepMikeLawler"
         },
         "state": "NY",
         "state_name": "New York",
@@ -6331,6 +6525,7 @@
         "party": "Democrat",
         "phone": "202-225-5441",
         "social": {
+          "bluesky": "reprileyny.bsky.social",
           "facebook": "RepRileyNY",
           "instagram": "RepRileyNY"
         },
@@ -6372,6 +6567,7 @@
         "party": "Democrat",
         "phone": "202-225-5076",
         "social": {
+          "bluesky": "reppaultonko.bsky.social",
           "facebook": "reppaultonko",
           "instagram": "reppaultonko",
           "twitter": "RepPaulTonko",
@@ -6400,6 +6596,7 @@
           "instagram": "repstefanik",
           "twitter": "RepStefanik",
           "twitter_id": "2962813893",
+          "youtube": "repelisestefanik",
           "youtube_id": "UCHvf42C8Vw6QnjwO2L2ukKA"
         },
         "state": "NY",
@@ -6419,6 +6616,7 @@
         "party": "Democrat",
         "phone": "202-225-3701",
         "social": {
+          "bluesky": "congressmannion.bsky.social",
           "facebook": "CongressmanJohnMannion",
           "instagram": "congressmannion",
           "twitter": "JohnMannionNY22"
@@ -6482,6 +6680,7 @@
         "party": "Democrat",
         "phone": "202-225-3615",
         "social": {
+          "bluesky": "morelle.house.gov",
           "facebook": "RepJoeMorelle",
           "twitter": "RepJoeMorelle",
           "twitter_id": "1064595993222615040"
@@ -6503,10 +6702,11 @@
         "party": "Democrat",
         "phone": "202-225-3306",
         "social": {
+          "bluesky": "reptimkennedy.bsky.social",
           "facebook": "reptimkennedy",
           "instagram": "reptimkennedy",
           "twitter": "reptimkennedy",
-          "youtube": "@reptimkennedy"
+          "youtube": "reptimkennedy"
         },
         "state": "NY",
         "state_name": "New York",
@@ -6566,12 +6766,12 @@
         "party": "Democrat",
         "phone": "202-225-3461",
         "social": {
-          "facebook": "gregorymeeksny05",
+          "facebook": "repgregorymeeks",
           "instagram": "repgregorymeeks",
           "twitter": "RepGregoryMeeks",
           "twitter_id": "22812754",
-          "youtube": "gwmeeks",
-          "youtube_id": "UCljJnwgQS6Z6-NypDyqKJZQ"
+          "youtube": "repgregorymeeks",
+          "youtube_id": "UCEBfDBHghdR-O5dRQgbQIDQ"
         },
         "state": "NY",
         "state_name": "New York",
@@ -6590,6 +6790,7 @@
         "party": "Democrat",
         "phone": "202-225-2601",
         "social": {
+          "bluesky": "meng.house.gov",
           "facebook": "repgracemeng",
           "twitter": "RepGraceMeng",
           "twitter_id": "1051127714",
@@ -6612,7 +6813,7 @@
         "party": "Democrat",
         "phone": "202-225-2361",
         "social": {
-          "facebook": "8037068318",
+          "facebook": "repnydiavelazquez",
           "twitter": "NydiaVelazquez",
           "twitter_id": "164369297",
           "youtube": "nydiavelazquez",
@@ -6635,7 +6836,7 @@
         "party": "Democrat",
         "phone": "202-225-5936",
         "social": {
-          "facebook": "RepHakeemJeffries",
+          "facebook": "repjeffries",
           "instagram": "repjeffries",
           "twitter": "RepJeffries",
           "twitter_id": "467823431",
@@ -6658,12 +6859,14 @@
         "party": "Democrat",
         "phone": "202-225-6231",
         "social": {
-          "facebook": "repyvettedclarke",
-          "instagram": "repyvettedclarke",
+          "bluesky": "repyvetteclarke.bsky.social",
+          "facebook": "repyvetteclarke",
+          "instagram": "repyvetteclarke",
+          "linkedin": "yvette-d-clarke-9b3aa810",
           "twitter": "RepYvetteClarke",
           "twitter_id": "240812994",
-          "youtube": "repyvetteclarke",
-          "youtube_id": "UC8SuQiuL2P9fUHAxuRoTdUQ"
+          "youtube": "RepYvetteDClarke",
+          "youtube_id": "UCuz1ofl3ZqdkjRahPzTKGDQ"
         },
         "state": "NY",
         "state_name": "New York",
@@ -6682,8 +6885,11 @@
         "party": "Democrat",
         "phone": "202-225-2216",
         "social": {
+          "bluesky": "repgreglandsman.bsky.social",
           "facebook": "RepGregLandsman",
           "instagram": "repgreglandsman",
+          "threads": "repgreglandsman",
+          "tiktok": "greglandsmanoh",
           "twitter": "repgreglandsman"
         },
         "state": "OH",
@@ -6707,8 +6913,7 @@
           "instagram": "repmiketurner",
           "twitter": "RepMikeTurner",
           "twitter_id": "51228911",
-          "youtube": "CongressmanTurner",
-          "youtube_id": "UC-6Ss-aZ3OPisf9GdVGtN8g"
+          "youtube_id": "UCxbpjLbEoYvOIfuRmfR7CWQ"
         },
         "state": "OH",
         "state_name": "Ohio",
@@ -6727,8 +6932,10 @@
         "party": "Democrat",
         "phone": "202-225-7032",
         "social": {
+          "bluesky": "repshontelbrown.bsky.social",
           "facebook": "RepShontelBrown",
           "mastodon": "@RepShontelBrown@mastodon.social",
+          "threads": "repshontel",
           "twitter": "RepShontelBrown",
           "twitter_id": "1456381091598700556"
         },
@@ -6752,7 +6959,7 @@
           "facebook": "RepTroyBalderson",
           "twitter": "RepBalderson",
           "twitter_id": "1037341536592310272",
-          "youtube": "UCm6vJzx-mu4Xr56FnQKRz0w"
+          "youtube_id": "UCm6vJzx-mu4Xr56FnQKRz0w"
         },
         "state": "OH",
         "state_name": "Ohio",
@@ -6771,11 +6978,12 @@
         "party": "Democrat",
         "phone": "202-225-6265",
         "social": {
+          "bluesky": "repemiliasykes.bsky.social",
           "facebook": "repemiliasykes",
           "instagram": "RepEmiliaSykes",
           "twitter": "RepEmiliaSykes",
           "twitter_id": "1611527835742519297",
-          "youtube": "@repemiliasykes"
+          "youtube": "repemiliasykes"
         },
         "state": "OH",
         "state_name": "Ohio",
@@ -6822,7 +7030,7 @@
           "facebook": "RepMikeCarey",
           "twitter": "RepMikeCarey",
           "twitter_id": "1457745193197780993",
-          "youtube": "@congressmanmikecarey"
+          "youtube": "congressmanmikecarey"
         },
         "state": "OH",
         "state_name": "Ohio",
@@ -6862,11 +7070,13 @@
         "party": "Democrat",
         "phone": "202-225-4324",
         "social": {
-          "facebook": "RepJoyceBeatty",
+          "bluesky": "repbeatty.bsky.social",
+          "facebook": "656884781042633",
           "instagram": "repbeatty",
           "instagram_id": 554027718,
           "twitter": "RepBeatty",
           "twitter_id": "1531521632",
+          "youtube": "RepBeatty",
           "youtube_id": "UCtVl3kb7Xvt3pY7l6x-M6LA"
         },
         "state": "OH",
@@ -6887,6 +7097,7 @@
         "phone": "202-225-2676",
         "social": {
           "facebook": "repjimjordan",
+          "flickr": "repjimjordan",
           "twitter": "Jim_Jordan",
           "twitter_id": "18166778",
           "youtube": "RepJimJordan",
@@ -6933,7 +7144,11 @@
         "office": "421 Cannon House Office Building",
         "party": "Republican",
         "phone": "202-225-5705",
-        "social": {},
+        "social": {
+          "facebook": "RepMikeRulli",
+          "instagram": "repmikerulli",
+          "twitter": "repmichaelrulli"
+        },
         "state": "OH",
         "state_name": "Ohio",
         "url": "https://rulli.house.gov"
@@ -6954,7 +7169,7 @@
           "facebook": "CongressmanMaxMiller",
           "instagram": "repmaxmiller",
           "twitter": "repmaxmiller",
-          "youtube": "@RepMaxMiller"
+          "youtube": "RepMaxMiller"
         },
         "state": "OH",
         "state_name": "Ohio",
@@ -6974,9 +7189,9 @@
         "phone": "202-225-6205",
         "social": {
           "facebook": "CongressmanWarrenDavidson",
-          "instagram": "instawarrendavidson",
-          "twitter": "WarrenDavidson",
-          "twitter_id": "742735530287304704",
+          "instagram": "repwarrendavidson",
+          "twitter": "Rep_Davidson",
+          "twitter_id": "1762595748238213120",
           "youtube_id": "UCMzuyZWzk44YRNesFzPTeUw"
         },
         "state": "OH",
@@ -6996,8 +7211,10 @@
         "party": "Democrat",
         "phone": "202-225-4146",
         "social": {
-          "facebook": "RepresentativeMarcyKaptur",
+          "bluesky": "repmarcykaptur.bsky.social",
+          "facebook": "repmarcykaptur",
           "instagram": "repmarcykaptur",
+          "medium": "RepMarcyKaptur",
           "twitter": "RepMarcyKaptur",
           "twitter_id": "581141508",
           "youtube": "USRepMarcyKaptur",
@@ -7011,23 +7228,18 @@
     "OK:1": [
       {
         "address": "171 Cannon House Office Building Washington DC 20515-3601",
-        "bioguide_id": "H001082",
+        "bioguide_id": "T000493",
         "chamber": "house",
         "district": "Oklahoma District 1",
         "district_number": 1,
-        "name": "Kevin Hern",
+        "name": "Mark Tedford",
         "office": "171 Cannon House Office Building",
         "party": "Republican",
         "phone": "202-225-2211",
-        "social": {
-          "facebook": "repkevinhern",
-          "twitter": "repkevinhern",
-          "twitter_id": "1067818539179024386",
-          "youtube": "UC9XRRGCgGOEtEOwUAo1rYZg"
-        },
+        "social": {},
         "state": "OK",
         "state_name": "Oklahoma",
-        "url": "https://hern.house.gov"
+        "url": null
       }
     ],
     "OK:2": [
@@ -7045,7 +7257,7 @@
           "facebook": "100089040632497",
           "instagram": "repbrecheen",
           "twitter": "repbrecheen",
-          "youtube": "UCSX3nV53o-1-e0nFA6pPs2w"
+          "youtube_id": "UCSX3nV53o-1-e0nFA6pPs2w"
         },
         "state": "OK",
         "state_name": "Oklahoma",
@@ -7092,7 +7304,7 @@
           "instagram": "TomColeOK04",
           "twitter": "TomColeOK04",
           "twitter_id": "23124635",
-          "youtube": "reptomcole",
+          "youtube": "TomColeOK04",
           "youtube_id": "UCvqzPm_YnNkfEHpm3SEMJMQ"
         },
         "state": "OK",
@@ -7133,6 +7345,7 @@
         "party": "Democrat",
         "phone": "202-225-0855",
         "social": {
+          "bluesky": "repbonamici.bsky.social",
           "facebook": "congresswomanbonamici",
           "instagram": "RepBonamici",
           "twitter": "RepBonamici",
@@ -7179,6 +7392,7 @@
         "party": "Democrat",
         "phone": "202-225-4811",
         "social": {
+          "bluesky": "repdexteror.bsky.social",
           "facebook": "RepDexterOR",
           "instagram": "repdexteror",
           "twitter": "RepDexterOR"
@@ -7200,6 +7414,7 @@
         "party": "Democrat",
         "phone": "202-225-6416",
         "social": {
+          "bluesky": "repvalhoyle.bsky.social",
           "facebook": "repvalhoyle",
           "instagram": "RepHoyle",
           "twitter": "repvalhoyle",
@@ -7222,8 +7437,11 @@
         "party": "Democrat",
         "phone": "202-225-5711",
         "social": {
+          "bluesky": "bynum.house.gov",
           "facebook": "repbynum",
           "instagram": "repbynum",
+          "threads": "repbynum",
+          "tiktok": "rep.bynum",
           "twitter": "RepBynum"
         },
         "state": "OR",
@@ -7243,6 +7461,7 @@
         "party": "Democrat",
         "phone": "202-225-5643",
         "social": {
+          "bluesky": "salinas.house.gov",
           "facebook": "RepSalinas",
           "instagram": "repsalinas",
           "twitter": "repsalinas"
@@ -7264,7 +7483,7 @@
         "party": "Republican",
         "phone": "202-225-4276",
         "social": {
-          "facebook": "repbrianfitzpatrick",
+          "facebook": "repbrianfitz",
           "instagram": "repbrianfitz",
           "twitter": "RepBrianFitz",
           "twitter_id": "816303263586914304",
@@ -7334,10 +7553,11 @@
         "party": "Democrat",
         "phone": "202-225-2135",
         "social": {
+          "bluesky": "repsummerlee.bsky.social",
           "facebook": "RepSummerLee",
           "instagram": "repsummerlee",
           "twitter": "RepSummerLee",
-          "youtube": "UCqQJ44qlkVxWV5N12YeacyA"
+          "youtube_id": "UCqQJ44qlkVxWV5N12YeacyA"
         },
         "state": "PA",
         "state_name": "Pennsylvania",
@@ -7423,7 +7643,7 @@
         "party": "Republican",
         "phone": "202-225-5406",
         "social": {
-          "facebook": "191056827594903",
+          "facebook": "mikekellypa",
           "twitter": "MikeKellyPA",
           "twitter_id": "935368364",
           "youtube": "repmikekelly",
@@ -7446,8 +7666,10 @@
         "party": "Democrat",
         "phone": "202-225-2301",
         "social": {
+          "bluesky": "deluzio.house.gov",
           "facebook": "RepChrisDeluzio",
           "instagram": "RepDeluzio",
+          "threads": "repdeluzio",
           "twitter": "RepDeluzio",
           "twitter_id": "1608934316779921408"
         },
@@ -7468,9 +7690,13 @@
         "party": "Democrat",
         "phone": "202-225-6111",
         "social": {
+          "bluesky": "congressmanboyle.bsky.social",
           "facebook": "CongressmanBoyle",
+          "mastodon": "@CongBoyle@mastodon.world",
+          "threads": "congressmanboyle",
           "twitter": "CongBoyle",
           "twitter_id": "4304448314",
+          "youtube": "congressmanboyle",
           "youtube_id": "UCMP_Anj7lz4eZuSh8GwFqQQ"
         },
         "state": "PA",
@@ -7490,8 +7716,10 @@
         "party": "Democrat",
         "phone": "202-225-4001",
         "social": {
+          "bluesky": "repdwightevans.bsky.social",
           "facebook": "RepDwightEvans",
           "instagram": "repdwightevans",
+          "mastodon": "@repdwightevans@mastodon.world",
           "twitter": "RepDwightEvans",
           "twitter_id": "90639372"
         },
@@ -7512,11 +7740,12 @@
         "party": "Democrat",
         "phone": "202-225-4731",
         "social": {
+          "bluesky": "repdean.bsky.social",
           "facebook": "RepMadeleineDean",
           "instagram": "repmadeleinedean",
           "twitter": "RepDean",
           "twitter_id": "567508925",
-          "youtube": "UCHj4veUyhPzzOW-Jvn7MqUg"
+          "youtube_id": "UCHj4veUyhPzzOW-Jvn7MqUg"
         },
         "state": "PA",
         "state_name": "Pennsylvania",
@@ -7535,8 +7764,10 @@
         "party": "Democrat",
         "phone": "202-225-2011",
         "social": {
+          "bluesky": "scanlon.house.gov",
           "facebook": "repmgs",
           "instagram": "repmgs",
+          "threads": "repmgs",
           "twitter": "RepMGS",
           "twitter_id": "1067541214671577093"
         },
@@ -7557,11 +7788,12 @@
         "party": "Democrat",
         "phone": "202-225-4315",
         "social": {
+          "bluesky": "houlahan.house.gov",
           "facebook": "RepChrissyHoulahan",
           "instagram": "repchrissyhoulahan",
           "twitter": "RepHoulahan",
           "twitter_id": "1052896620797460481",
-          "youtube": "UCGydnnhsUZqFBscmcWcT-zQ"
+          "youtube_id": "UCGydnnhsUZqFBscmcWcT-zQ"
         },
         "state": "PA",
         "state_name": "Pennsylvania",
@@ -7799,7 +8031,7 @@
           "instagram": "repralphnorman",
           "twitter": "RepRalphNorman",
           "twitter_id": "880480631108644864",
-          "youtube": "UCVVIZjUpGRB1pgQGDBVBU8Q"
+          "youtube_id": "UCVVIZjUpGRB1pgQGDBVBU8Q"
         },
         "state": "SC",
         "state_name": "South Carolina",
@@ -7818,8 +8050,10 @@
         "party": "Democrat",
         "phone": "202-225-3315",
         "social": {
-          "facebook": "jameseclyburn",
+          "bluesky": "repjamesclyburn.bsky.social",
+          "facebook": "repjamesclyburn",
           "instagram": "repjamesclyburn",
+          "threads": "repjamesclyburn",
           "twitter": "RepJamesClyburn",
           "twitter_id": "188019606",
           "youtube": "repjamesclyburn",
@@ -7846,7 +8080,7 @@
           "instagram": "reprussellfry",
           "twitter": "RepRussellFry",
           "twitter_id": "1603514304354983941",
-          "youtube": "@reprussellfry"
+          "youtube": "reprussellfry"
         },
         "state": "SC",
         "state_name": "South Carolina",
@@ -8015,7 +8249,12 @@
         "office": "2446 Rayburn House Office Building",
         "party": "Republican",
         "phone": "202-225-2811",
-        "social": {},
+        "social": {
+          "facebook": "RepVanEpps",
+          "instagram": "repvaneppstn",
+          "twitter": "repvanepps",
+          "youtube_id": "UChI1UwZkFRh_Fctl9Ah5z8A"
+        },
         "state": "TN",
         "state_name": "Tennessee",
         "url": "https://vanepps.house.gov"
@@ -8056,6 +8295,7 @@
         "party": "Democrat",
         "phone": "202-225-3265",
         "social": {
+          "bluesky": "repcohen.bsky.social",
           "facebook": "CongressmanSteveCohen",
           "instagram": "repcohen",
           "twitter": "RepCohen",
@@ -8083,7 +8323,7 @@
           "facebook": "RepNateMoran",
           "instagram": "RepNateMoran",
           "twitter": "RepNateMoran",
-          "youtube": "@RepNateMoran"
+          "youtube": "RepNateMoran"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8130,7 +8370,7 @@
           "instagram": "repaugustpfluger",
           "twitter": "RepPfluger",
           "twitter_id": "1341120751399809026",
-          "youtube": "UC8bJT16wpa7co50ELvpMTTg"
+          "youtube_id": "UC8bJT16wpa7co50ELvpMTTg"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8172,6 +8412,7 @@
         "social": {
           "facebook": "RepRonnyJackson",
           "instagram": "RepRonnyJackson",
+          "rumble": "RepRonnyJackson",
           "twitter": "RepRonnyJackson",
           "twitter_id": "1341903465610686464"
         },
@@ -8219,7 +8460,7 @@
           "facebook": "RepMonicaDLC",
           "instagram": "RepMonicaDLC",
           "twitter": "RepMonicaDLC",
-          "youtube": "@RepMonicaDLC"
+          "youtube": "RepMonicaDLC"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8242,7 +8483,7 @@
           "instagram": "repescobar",
           "twitter": "RepEscobar",
           "twitter_id": "1075517806551154689",
-          "youtube": "UC46TX2P8K0CA_4gZv8_R2Og"
+          "youtube_id": "UC46TX2P8K0CA_4gZv8_R2Og"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8265,7 +8506,7 @@
           "instagram": "congressmanpetesessions",
           "twitter": "PeteSessions",
           "twitter_id": "24735461",
-          "youtube": "@congressmanpetesessions"
+          "youtube": "congressmanpetesessions"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8283,7 +8524,13 @@
         "office": "1318 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-3816",
-        "social": {},
+        "social": {
+          "bluesky": "menefee.house.gov",
+          "facebook": "repcdmenefee",
+          "instagram": "repcdmenefee",
+          "threads": "repcdmenefee",
+          "twitter": "RepCDMenefee"
+        },
         "state": "TX",
         "state_name": "Texas",
         "url": "https://menefee.house.gov"
@@ -8301,11 +8548,11 @@
         "party": "Republican",
         "phone": "202-225-4005",
         "social": {
-          "facebook": "JodeyArrington",
+          "facebook": "repjodeyarrington",
           "instagram": "repjodeyarrington",
           "twitter": "RepArrington",
           "twitter_id": "816284664658874368",
-          "youtube": "UC3lif8TFPOe-tJ2-pE4Rp7Q"
+          "youtube_id": "UC3lif8TFPOe-tJ2-pE4Rp7Q"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8328,7 +8575,7 @@
           "instagram": "dancrenshawtx",
           "twitter": "RepDanCrenshaw",
           "twitter_id": "1080894931311431682",
-          "youtube": "UC2XDiCjAHtJqnSEzrHAY5IQ"
+          "youtube_id": "UC2XDiCjAHtJqnSEzrHAY5IQ"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8347,10 +8594,12 @@
         "party": "Democrat",
         "phone": "202-225-3236",
         "social": {
-          "facebook": "326420614138023",
+          "bluesky": "joaquincastrotx.bsky.social",
+          "facebook": "joaquincastrotx",
           "instagram": "joaquincastrotx",
           "instagram_id": 378492005,
           "mastodon": "@Joaquincastrotx@mastodon.social",
+          "threads": "joaquincastrotx",
           "twitter": "JoaquinCastrotx",
           "twitter_id": "231510077",
           "youtube": "JoaquinCastroTX",
@@ -8480,9 +8729,9 @@
         "party": "Republican",
         "phone": "202-225-7742",
         "social": {
-          "facebook": "RepCloudTX",
-          "instagram": "repcloudtx",
-          "twitter": "RepCloudTX",
+          "facebook": "repmichaelcloud",
+          "instagram": "repmichaelcloud",
+          "twitter": "RepMichaelCloud",
           "twitter_id": "1039879658400112640",
           "youtube": "RepCloudTX"
         },
@@ -8503,8 +8752,9 @@
         "party": "Democrat",
         "phone": "202-225-1640",
         "social": {
-          "facebook": "152569121550",
+          "facebook": "repcuellar",
           "instagram": "RepCuellar",
+          "threads": "repcuellar",
           "twitter": "RepCuellar",
           "twitter_id": "210926192",
           "youtube": "henrycuellar",
@@ -8569,6 +8819,7 @@
         "party": "Democrat",
         "phone": "202-225-8885",
         "social": {
+          "bluesky": "repjasmine.bsky.social",
           "facebook": "RepJasmine",
           "instagram": "RepJasmine",
           "twitter": "RepJasmine",
@@ -8616,6 +8867,7 @@
         "party": "Democrat",
         "phone": "202-225-2231",
         "social": {
+          "bluesky": "repjuliejohnson.bsky.social",
           "facebook": "61569064997067",
           "instagram": "repjuliejohnson",
           "twitter": "RepJulieJohnson"
@@ -8662,8 +8914,8 @@
         "party": "Democrat",
         "phone": "202-225-2531",
         "social": {
-          "facebook": "USCongressmanVicenteGonzalez",
-          "instagram": "repvicentegonzaleztx",
+          "facebook": "repvicentegonzalez",
+          "instagram": "repvicentegonzalez",
           "twitter": "RepGonzalez",
           "twitter_id": "818536152588238849",
           "youtube_id": "UC5H6oYLKQ_xIXO5CG7fh4hw"
@@ -8685,6 +8937,7 @@
         "party": "Democrat",
         "phone": "202-225-5645",
         "social": {
+          "bluesky": "repcasar.bsky.social",
           "facebook": "RepCasar",
           "instagram": "RepCasar",
           "twitter": "RepCasar",
@@ -8729,7 +8982,8 @@
         "party": "Democrat",
         "phone": "202-225-4865",
         "social": {
-          "facebook": "lloyddoggett",
+          "bluesky": "doggett.house.gov",
+          "facebook": "replloyddoggett",
           "instagram": "replloyddoggett",
           "twitter": "RepLloydDoggett",
           "twitter_id": "153944899",
@@ -8755,7 +9009,7 @@
         "social": {
           "facebook": "RepWesleyHunt",
           "instagram": "repwph",
-          "twitter": "RepWesleyHunt",
+          "twitter": "RepWPH",
           "twitter_id": "1602751001756311556"
         },
         "state": "TX",
@@ -8798,7 +9052,7 @@
         "party": "Republican",
         "phone": "202-225-3484",
         "social": {
-          "youtube": "UCaEs0pYlL_1cLlPBHfl0RIg"
+          "youtube_id": "UCaEs0pYlL_1cLlPBHfl0RIg"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8838,11 +9092,13 @@
         "party": "Democrat",
         "phone": "202-225-2571",
         "social": {
+          "bluesky": "repfletcher.bsky.social",
           "facebook": "RepFletcher",
           "instagram": "repfletcher",
+          "threads": "repfletcher",
           "twitter": "RepFletcher",
           "twitter_id": "1075904377221722113",
-          "youtube": "UCIWDLoDPvawP118TNWi-9rg"
+          "youtube_id": "UCIWDLoDPvawP118TNWi-9rg"
         },
         "state": "TX",
         "state_name": "Texas",
@@ -8911,7 +9167,7 @@
           "instagram": "repblakemoore",
           "twitter": "RepBlakeMoore",
           "twitter_id": "1337452596093587462",
-          "youtube": "@RepBlakeMoore"
+          "youtube": "RepBlakeMoore"
         },
         "state": "UT",
         "state_name": "Utah",
@@ -8933,7 +9189,7 @@
           "facebook": "61555755717517",
           "instagram": "RepCelesteMaloy",
           "twitter": "RepMaloyUtah",
-          "youtube": "@RepCelesteMaloy"
+          "youtube": "RepCelesteMaloy"
         },
         "state": "UT",
         "state_name": "Utah",
@@ -8977,7 +9233,7 @@
           "instagram": "repburgessowens",
           "twitter": "RepBurgessOwens",
           "twitter_id": "1344481217685692416",
-          "youtube": "UCxeB7xjbLDJM9Yw6brXsX6Q"
+          "youtube_id": "UCxeB7xjbLDJM9Yw6brXsX6Q"
         },
         "state": "UT",
         "state_name": "Utah",
@@ -9020,8 +9276,10 @@
         "party": "Democrat",
         "phone": "202-225-5136",
         "social": {
+          "bluesky": "repsuhas.bsky.social",
           "facebook": "RepSuhasSubramanyam",
           "instagram": "repsuhas",
+          "tiktok": "repsuhas",
           "twitter": "RepSuhas"
         },
         "state": "VA",
@@ -9040,7 +9298,16 @@
         "office": "2265 Rayburn House Office Building",
         "party": "Democrat",
         "phone": "202-225-1492",
-        "social": {},
+        "social": {
+          "bluesky": "repwalkinshaw.bsky.social",
+          "facebook": "RepJamesWalkinshaw",
+          "instagram": "rep_walkinshaw",
+          "linkedin": "repwalkinshaw",
+          "threads": "rep_walkinshaw",
+          "twitter": "Rep_Walkinshaw",
+          "youtube": "repwalkinshaw",
+          "youtube_id": "UCvpzwNyuu1xsJNpbrfB9Zrw"
+        },
         "state": "VA",
         "state_name": "Virginia",
         "url": "https://walkinshaw.house.gov"
@@ -9061,7 +9328,7 @@
           "facebook": "repjenkiggans",
           "instagram": "repjenkiggans",
           "twitter": "RepJenKiggans",
-          "youtube": "@repjenkiggans"
+          "youtube": "repjenkiggans"
         },
         "state": "VA",
         "state_name": "Virginia",
@@ -9081,6 +9348,7 @@
         "phone": "202-225-8351",
         "social": {
           "facebook": "RepBobbyScott",
+          "flickr": "repbobbyscott",
           "instagram": "repbobbyscott",
           "instagram_id": 1173348983,
           "twitter": "BobbyScott",
@@ -9105,7 +9373,9 @@
         "party": "Democrat",
         "phone": "202-225-6365",
         "social": {
+          "bluesky": "mcclellan.house.gov",
           "instagram": "repmcclellan",
+          "threads": "repmcclellan",
           "twitter": "RepMcClellan"
         },
         "state": "VA",
@@ -9150,7 +9420,7 @@
           "instagram": "repbencline",
           "twitter": "RepBenCline",
           "twitter_id": "1072158357237174272",
-          "youtube": "@congressmanbencline8000"
+          "youtube": "congressmanbencline8000"
         },
         "state": "VA",
         "state_name": "Virginia",
@@ -9169,8 +9439,10 @@
         "party": "Democrat",
         "phone": "202-225-2815",
         "social": {
+          "bluesky": "repvindman.bsky.social",
           "facebook": "CongressmanEugeneVindman",
           "instagram": "repvindman",
+          "threads": "repvindman",
           "twitter": "RepVindman"
         },
         "state": "VA",
@@ -9190,11 +9462,14 @@
         "party": "Democrat",
         "phone": "202-225-4376",
         "social": {
+          "bluesky": "beyer.house.gov",
           "facebook": "RepDonBeyer",
           "instagram": "repdonbeyer",
           "mastodon": "@RepDonBeyer@mas.to",
+          "threads": "repdonbeyer",
           "twitter": "RepDonBeyer",
           "twitter_id": "2962868158",
+          "youtube": "RepDonBeyer",
           "youtube_id": "UCPJGVbOVcAVGiBwq8qr_T9w"
         },
         "state": "VA",
@@ -9261,11 +9536,13 @@
         "party": "Democrat",
         "phone": "202-225-4115",
         "social": {
+          "bluesky": "balint.house.gov",
           "facebook": "repbeccab",
           "instagram": "repbeccab",
           "twitter": "RepBeccaB",
           "twitter_id": "1606115178210365448",
-          "youtube": "YouTubeChannelID"
+          "youtube": "repbeccab",
+          "youtube_id": "UCMC34yudOdRW3VNzocAlhtw"
         },
         "state": "VT",
         "state_name": "Vermont",
@@ -9284,6 +9561,7 @@
         "party": "Democrat",
         "phone": "202-225-6311",
         "social": {
+          "bluesky": "repdelbene.bsky.social",
           "facebook": "RepDelBene",
           "instagram": "repdelbene",
           "twitter": "RepDelBene",
@@ -9309,6 +9587,8 @@
         "social": {
           "facebook": "RepStricklandWA",
           "instagram": "repstricklandwa",
+          "mastodon": "@RepStricklandWA@mastodon.social",
+          "threads": "repstricklandwa",
           "twitter": "RepStricklandWA",
           "twitter_id": "1343646545955213312"
         },
@@ -9353,11 +9633,12 @@
         "party": "Democrat",
         "phone": "202-225-3536",
         "social": {
+          "bluesky": "gluesenkampperez.house.gov",
           "facebook": "RepMGP",
           "instagram": "repmgp",
           "twitter": "RepMGP",
           "twitter_id": "1603127874512453632",
-          "youtube": "@repmgp"
+          "youtube": "repmgp"
         },
         "state": "WA",
         "state_name": "Washington",
@@ -9419,7 +9700,13 @@
         "office": "1531 Longworth House Office Building",
         "party": "Democrat",
         "phone": "202-225-5916",
-        "social": {},
+        "social": {
+          "bluesky": "repemilyrandall.bsky.social",
+          "facebook": "RepEmilyRandall",
+          "instagram": "repemilyrandall",
+          "youtube": "CongresswomanEmilyRandall",
+          "youtube_id": "UCXN0DLTU3Xg2nQxw3rZqhvA"
+        },
         "state": "WA",
         "state_name": "Washington",
         "url": "https://randall.house.gov"
@@ -9442,6 +9729,7 @@
           "mastodon": "@RepJayapal@mastodon.social",
           "twitter": "RepJayapal",
           "twitter_id": "815733290955112448",
+          "youtube": "repjayapal",
           "youtube_id": "UCmyD0_-2Oowkfwc_Raghclw"
         },
         "state": "WA",
@@ -9461,6 +9749,7 @@
         "party": "Democrat",
         "phone": "202-225-7761",
         "social": {
+          "bluesky": "repkimschrier.bsky.social",
           "facebook": "repkimschrier",
           "twitter": "RepKimSchrier",
           "twitter_id": "1080462532815532032"
@@ -9482,11 +9771,12 @@
         "party": "Democrat",
         "phone": "202-225-8901",
         "social": {
+          "bluesky": "adamsmith.house.gov",
           "facebook": "RepAdamSmith",
           "instagram": "repadamsmith",
           "twitter": "RepAdamSmith",
           "twitter_id": "58928690",
-          "youtube": "CongressmanAdamSmith",
+          "youtube": "repadamsmith",
           "youtube_id": "UCcrHso483LOfC6WwDnzAh-g"
         },
         "state": "WA",
@@ -9526,9 +9816,11 @@
         "party": "Democrat",
         "phone": "202-225-2906",
         "social": {
+          "bluesky": "pocan.house.gov",
           "facebook": "repmarkpocan",
           "instagram": "repmarkpocan",
           "instagram_id": 1422301608,
+          "tiktok": "repmarkpocan",
           "twitter": "RepMarkPocan",
           "twitter_id": "1206227149",
           "youtube": "repmarkpocan",
@@ -9573,6 +9865,7 @@
         "party": "Democrat",
         "phone": "202-225-4572",
         "social": {
+          "bluesky": "repgwenmoore.bsky.social",
           "facebook": "GwenSMoore",
           "instagram": "RepGwenMoore",
           "twitter": "RepGwenMoore",
@@ -9725,7 +10018,7 @@
         "phone": "202-225-2311",
         "social": {
           "twitter": "RepHageman",
-          "youtube": "@rephageman"
+          "youtube": "rephageman"
         },
         "state": "WY",
         "state_name": "Wyoming",
@@ -9792,7 +10085,7 @@
           "facebook": "senkatiebritt",
           "instagram": "senkatiebritt",
           "twitter": "SenKatieBritt",
-          "youtube": "UCbrYQF8n5ftTPqn8ZNo5vYw"
+          "youtube_id": "UCbrYQF8n5ftTPqn8ZNo5vYw"
         },
         "state": "AL",
         "state_name": "Alabama",
@@ -9874,6 +10167,7 @@
         "social": {
           "facebook": "SenMarkKelly",
           "instagram": "senmarkkelly",
+          "medium": "SenMarkKelly",
           "twitter": "SenMarkKelly",
           "twitter_id": "1324926274888888320",
           "youtube": "SenMarkKelly"
@@ -9892,8 +10186,10 @@
         "party": "Democrat",
         "phone": "202-224-4521",
         "social": {
+          "bluesky": "gallego.senate.gov",
           "facebook": "RepRubenGallego",
           "instagram": "reprubengallego",
+          "threads": "senrubengallego",
           "twitter": "RepRubenGallego",
           "twitter_id": "2966570782"
         },
@@ -9913,6 +10209,7 @@
         "party": "Democrat",
         "phone": "202-224-3841",
         "social": {
+          "bluesky": "schiff.senate.gov",
           "facebook": "SenAdamSchiff",
           "instagram": "SenAdamSchiff",
           "twitter": "SenAdamSchiff",
@@ -9953,11 +10250,13 @@
         "party": "Democrat",
         "phone": "202-224-5941",
         "social": {
+          "bluesky": "hickenlooper.senate.gov",
           "facebook": "SenatorHick",
           "instagram": "senatorhick",
+          "tiktok": "senatorhick",
           "twitter": "SenatorHick",
           "twitter_id": "1318728336923787264",
-          "youtube": "UCU6pcq-AZA9wnmIPBj6ePwQ"
+          "youtube_id": "UCU6pcq-AZA9wnmIPBj6ePwQ"
         },
         "state": "CO",
         "state_name": "Colorado",
@@ -9973,8 +10272,10 @@
         "party": "Democrat",
         "phone": "202-224-5852",
         "social": {
+          "bluesky": "bennet.senate.gov",
           "facebook": "senbennetco",
           "instagram": "SenBennetCO",
+          "threads": "senatorbennet",
           "twitter": "SenatorBennet",
           "twitter_id": "224285242",
           "youtube": "SenatorBennet",
@@ -9997,6 +10298,7 @@
         "phone": "202-224-4041",
         "social": {
           "facebook": "chrismurphyct",
+          "flickr": "senatormurphy",
           "instagram": "senchrismurphy",
           "twitter": "SenMurphyOffice",
           "twitter_id": "2853793517",
@@ -10017,6 +10319,7 @@
         "party": "Democrat",
         "phone": "202-224-2823",
         "social": {
+          "bluesky": "blumenthal.senate.gov",
           "facebook": "SenBlumenthal",
           "instagram": "senblumenthal",
           "twitter": "SenBlumenthal",
@@ -10040,6 +10343,7 @@
         "party": "Democrat",
         "phone": "202-224-5042",
         "social": {
+          "bluesky": "coons.senate.gov",
           "facebook": "senatorchriscoons",
           "instagram": "senatorchriscoons",
           "instagram_id": 25194715,
@@ -10062,6 +10366,7 @@
         "party": "Democrat",
         "phone": "202-224-2441",
         "social": {
+          "bluesky": "bluntrochester.senate.gov",
           "facebook": "Rep.BluntRochester",
           "instagram": "senlbr",
           "twitter": "SenLBR",
@@ -10119,6 +10424,7 @@
         "party": "Democrat",
         "phone": "202-224-3521",
         "social": {
+          "bluesky": "ossoff.senate.gov",
           "facebook": "SenOssoff",
           "instagram": "jonossoff",
           "twitter": "SenOssoff",
@@ -10138,6 +10444,7 @@
         "party": "Democrat",
         "phone": "202-224-3643",
         "social": {
+          "bluesky": "warnock.senate.gov",
           "facebook": "SenatorWarnock",
           "twitter": "SenatorWarnock",
           "twitter_id": "1352287997853622273",
@@ -10180,9 +10487,11 @@
         "party": "Democrat",
         "phone": "202-224-6361",
         "social": {
+          "bluesky": "hirono.senate.gov",
           "facebook": "senatorhirono",
           "instagram": "maziehirono",
           "instagram_id": 304094084,
+          "threads": "maziehirono",
           "twitter": "MazieHirono",
           "twitter_id": "92186819",
           "youtube": "CongresswomanHirono",
@@ -10206,6 +10515,7 @@
         "social": {
           "facebook": "grassley",
           "instagram": "senatorchuckgrassley",
+          "medium": "ChuckGrassley",
           "twitter": "ChuckGrassley",
           "twitter_id": "10615232",
           "youtube": "senchuckgrassley",
@@ -10292,7 +10602,9 @@
         "party": "Democrat",
         "phone": "202-224-2152",
         "social": {
+          "bluesky": "durbin.senate.gov",
           "facebook": "SenatorDurbin",
+          "flickr": "senatordurbin",
           "twitter": "SenatorDurbin",
           "twitter_id": "247334603",
           "youtube": "SenatorDurbin",
@@ -10312,9 +10624,11 @@
         "party": "Democrat",
         "phone": "202-224-2854",
         "social": {
+          "bluesky": "duckworth.senate.gov",
           "facebook": "SenDuckworth",
           "instagram": "SenDuckworth",
           "instagram_id": 1387939090,
+          "threads": "senduckworth",
           "twitter": "SenDuckworth",
           "twitter_id": "1058520120",
           "youtube": "repduckworth",
@@ -10358,6 +10672,7 @@
         "social": {
           "facebook": "SenatorToddYoung",
           "instagram": "sentoddyoung",
+          "threads": "sentoddyoung",
           "twitter": "SenToddYoung",
           "twitter_id": "234128524",
           "youtube": "RepToddYoung",
@@ -10405,7 +10720,7 @@
           "instagram": "senrogermarshall",
           "twitter": "SenatorMarshall",
           "twitter_id": "1336344005588738052",
-          "youtube": "UCR3nOFMqBB-kRpKFwgapMaQ"
+          "youtube_id": "UCR3nOFMqBB-kRpKFwgapMaQ"
         },
         "state": "KS",
         "state_name": "Kansas",
@@ -10489,13 +10804,14 @@
         "social": {
           "facebook": "JohnKennedyLouisiana",
           "instagram": "SenJohnKennedy",
+          "linkedin": "senjohnkennedy",
           "twitter": "SenJohnKennedy",
           "twitter_id": "816683274076614656",
-          "youtube": "UCDgjkA5Y_npoxeUiSW18JZQ"
+          "youtube_id": "UCDgjkA5Y_npoxeUiSW18JZQ"
         },
         "state": "LA",
         "state_name": "Louisiana",
-        "url": "https://www.kennedy.senate.gov/public"
+        "url": "https://www.kennedy.senate.gov"
       }
     ],
     "MA": [
@@ -10509,6 +10825,7 @@
         "party": "Democrat",
         "phone": "202-224-2742",
         "social": {
+          "bluesky": "markey.senate.gov",
           "facebook": "EdJMarkey",
           "instagram": "senmarkeymemes",
           "twitter": "SenMarkey",
@@ -10530,6 +10847,7 @@
         "party": "Democrat",
         "phone": "202-224-4543",
         "social": {
+          "bluesky": "warren.senate.gov",
           "facebook": "senatorelizabethwarren",
           "instagram": "senwarren",
           "twitter": "SenWarren",
@@ -10553,12 +10871,14 @@
         "party": "Democrat",
         "phone": "202-224-4524",
         "social": {
+          "bluesky": "alsobrooks.senate.gov",
           "facebook": "SenatorAlsobrooks",
-          "instagram": "sen_alsobrooks"
+          "instagram": "sen_alsobrooks",
+          "threads": "sen_alsobrooks"
         },
         "state": "MD",
         "state_name": "Maryland",
-        "url": "https://www.alsobrooks.senate.gov"
+        "url": "https://alsobrooks.senate.gov"
       },
       {
         "address": "730 Hart Senate Office Building Washington DC 20510",
@@ -10570,6 +10890,7 @@
         "party": "Democrat",
         "phone": "202-224-4654",
         "social": {
+          "bluesky": "vanhollen.senate.gov",
           "facebook": "chrisvanhollen",
           "instagram": "chrisvanhollen",
           "instagram_id": 268595235,
@@ -10637,8 +10958,10 @@
         "party": "Democrat",
         "phone": "202-224-4822",
         "social": {
+          "bluesky": "slotkin.senate.gov",
           "facebook": "SenElissaSlotkin",
           "instagram": "senslotkin",
+          "threads": "senslotkin",
           "twitter": "RepSlotkin",
           "twitter_id": "1078401427347857408"
         },
@@ -10657,6 +10980,7 @@
         "phone": "202-224-6221",
         "social": {
           "facebook": "SenGaryPeters",
+          "flickr": "sengarypeters",
           "instagram": "sengarypeters",
           "instagram_id": 1640246681,
           "twitter": "SenGaryPeters",
@@ -10699,6 +11023,7 @@
         "party": "Democrat",
         "phone": "202-224-5641",
         "social": {
+          "bluesky": "smith.senate.gov",
           "facebook": "USSenTinaSmith",
           "instagram": "senatortinasmith",
           "twitter": "SenTinaSmith",
@@ -10723,7 +11048,7 @@
           "facebook": "116059838031776",
           "instagram": "senericschmitt",
           "twitter": "SenEricSchmitt",
-          "youtube": "@senericschmitt"
+          "youtube": "senericschmitt"
         },
         "state": "MO",
         "state_name": "Missouri",
@@ -10743,7 +11068,7 @@
           "instagram": "senatorhawley",
           "twitter": "SenHawleyPress",
           "twitter_id": "1080960924687704064",
-          "youtube": "UCMzt8xq6qQ3XQ_DlNfJx0-w"
+          "youtube_id": "UCMzt8xq6qQ3XQ_DlNfJx0-w"
         },
         "state": "MO",
         "state_name": "Missouri",
@@ -10847,7 +11172,7 @@
           "instagram": "sentedbudd",
           "twitter": "RepTedBudd",
           "twitter_id": "817138492614524928",
-          "youtube": "@sentedbudd"
+          "youtube": "sentedbudd"
         },
         "state": "NC",
         "state_name": "North Carolina",
@@ -10954,7 +11279,7 @@
           "facebook": "SenatorRicketts",
           "instagram": "SenatorRicketts",
           "twitter": "SenatorRicketts",
-          "youtube": "@SenatorRicketts"
+          "youtube": "SenatorRicketts"
         },
         "state": "NE",
         "state_name": "Nebraska",
@@ -10972,6 +11297,7 @@
         "party": "Democrat",
         "phone": "202-224-2841",
         "social": {
+          "bluesky": "shaheen.senate.gov",
           "facebook": "SenatorShaheen",
           "instagram": "senatorshaheen",
           "twitter": "SenatorShaheen",
@@ -10993,7 +11319,9 @@
         "party": "Democrat",
         "phone": "202-224-3324",
         "social": {
+          "bluesky": "hassan.senate.gov",
           "facebook": "SenatorHassan",
+          "flickr": "SenatorHassan",
           "instagram": "senatorhassan",
           "twitter": "SenatorHassan",
           "twitter_id": "946549322"
@@ -11014,8 +11342,11 @@
         "party": "Democrat",
         "phone": "202-224-4744",
         "social": {
+          "bluesky": "kim.senate.gov",
           "facebook": "SenatorAndyKim",
-          "instagram": "SenatorAndyKim"
+          "instagram": "SenatorAndyKim",
+          "substack": "senatorandykim",
+          "threads": "senatorandykim"
         },
         "state": "NJ",
         "state_name": "New Jersey",
@@ -11054,6 +11385,7 @@
         "party": "Democrat",
         "phone": "202-224-6621",
         "social": {
+          "bluesky": "lujan.senate.gov",
           "facebook": "SenatorLujan",
           "instagram": "senatorlujan",
           "twitter": "SenatorLujan",
@@ -11073,9 +11405,12 @@
         "party": "Democrat",
         "phone": "202-224-5521",
         "social": {
+          "bluesky": "heinrich.senate.gov",
           "facebook": "MartinHeinrich",
+          "flickr": "martinheinrich",
           "instagram": "senatormartinheinrich",
           "instagram_id": 285288987,
+          "threads": "senatormartinheinrich",
           "twitter": "MartinHeinrich",
           "twitter_id": "1099199839",
           "youtube": "SenMartinHeinrich",
@@ -11099,6 +11434,7 @@
         "social": {
           "facebook": "SenatorCortezMasto",
           "instagram": "sencortezmasto",
+          "threads": "sencortezmasto",
           "twitter": "SenCortezMasto",
           "twitter_id": "811313565760163844",
           "youtube_id": "UCip_83SiKUqwnUT57VOXrCg"
@@ -11117,7 +11453,9 @@
         "party": "Democrat",
         "phone": "202-224-6244",
         "social": {
+          "bluesky": "rosen.senate.gov",
           "facebook": "RepJackyRosen",
+          "flickr": "200019444@N03",
           "instagram": "repjackyrosen",
           "twitter": "SenJackyRosen",
           "twitter_id": "818554054309715969"
@@ -11138,6 +11476,7 @@
         "party": "Democrat",
         "phone": "202-224-6542",
         "social": {
+          "bluesky": "schumer.senate.gov",
           "facebook": "senschumer",
           "instagram": "senschumer",
           "twitter": "SenSchumer",
@@ -11206,20 +11545,6 @@
     ],
     "OK": [
       {
-        "address": "330 Hart Senate Office Building Washington DC 20510",
-        "bioguide_id": "A000383",
-        "chamber": "senate",
-        "class": 2,
-        "name": "Alan Armstrong",
-        "office": "330 Hart Senate Office Building",
-        "party": "Republican",
-        "phone": "202-224-4721",
-        "social": {},
-        "state": "OK",
-        "state_name": "Oklahoma",
-        "url": "https://www.armstrong.senate.gov"
-      },
-      {
         "address": "731 Hart Senate Office Building Washington DC 20510",
         "bioguide_id": "L000575",
         "chamber": "senate",
@@ -11232,6 +11557,7 @@
           "facebook": "SenatorLankford",
           "instagram": "senatorlankford",
           "instagram_id": 1552251018,
+          "threads": "senatorlankford",
           "twitter": "SenatorLankford",
           "twitter_id": "225921757",
           "youtube": "SenatorLankford",
@@ -11240,6 +11566,25 @@
         "state": "OK",
         "state_name": "Oklahoma",
         "url": "https://www.lankford.senate.gov"
+      },
+      {
+        "address": "142 Hart Senate Office Building Washington DC 20510",
+        "bioguide_id": "H001082",
+        "chamber": "senate",
+        "class": 2,
+        "name": "Kevin Hern",
+        "office": "142 Hart Senate Office Building",
+        "party": "Republican",
+        "phone": "202-224-4721",
+        "social": {
+          "facebook": "repkevinhern",
+          "twitter": "repkevinhern",
+          "twitter_id": "1067818539179024386",
+          "youtube_id": "UC9XRRGCgGOEtEOwUAo1rYZg"
+        },
+        "state": "OK",
+        "state_name": "Oklahoma",
+        "url": "https://www.hern.senate.gov"
       }
     ],
     "OR": [
@@ -11275,9 +11620,11 @@
         "party": "Democrat",
         "phone": "202-224-5244",
         "social": {
+          "bluesky": "wyden.senate.gov",
           "facebook": "senatorronwyden",
           "instagram": "ronwyden",
           "instagram_id": 9443881,
+          "medium": "RonWyden",
           "twitter": "RonWyden",
           "twitter_id": "250188760",
           "youtube": "senronwyden",
@@ -11301,11 +11648,11 @@
         "social": {
           "facebook": "SenMcCormickPA",
           "instagram": "senmccormickpa",
-          "youtube": "@SenMcCormickPA"
+          "youtube": "SenMcCormickPA"
         },
         "state": "PA",
         "state_name": "Pennsylvania",
-        "url": "https://www.mccormick.senate.gov"
+        "url": "https://mccormick.senate.gov"
       },
       {
         "address": "142 Russell Senate Office Building Washington DC 20510",
@@ -11317,8 +11664,10 @@
         "party": "Democrat",
         "phone": "202-224-4254",
         "social": {
+          "bluesky": "fetterman.senate.gov",
           "facebook": "SenFettermanPA",
-          "instagram": "senfettermanpa"
+          "instagram": "senfettermanpa",
+          "threads": "senfettermanpa"
         },
         "state": "PA",
         "state_name": "Pennsylvania",
@@ -11336,6 +11685,7 @@
         "party": "Democrat",
         "phone": "202-224-4642",
         "social": {
+          "bluesky": "reed.senate.gov",
           "facebook": "SenJackReed",
           "twitter": "SenJackReed",
           "twitter_id": "486694111",
@@ -11356,8 +11706,10 @@
         "party": "Democrat",
         "phone": "202-224-2921",
         "social": {
+          "bluesky": "whitehouse.senate.gov",
           "facebook": "SenatorWhitehouse",
           "instagram": "SenWhitehouse",
+          "tiktok": "senwhitehouse",
           "twitter": "SenWhitehouse",
           "twitter_id": "242555999",
           "youtube": "SenatorWhitehouse",
@@ -11395,6 +11747,7 @@
         "social": {
           "facebook": "SenatorTimScott",
           "instagram": "SenatorTimScott",
+          "linkedin": "senatortimscott",
           "twitter": "SenatorTimScott",
           "twitter_id": "217543151",
           "youtube": "SenatorTimScott",
@@ -11463,7 +11816,7 @@
           "instagram": "senatorhagerty",
           "twitter": "SenatorHagerty",
           "twitter_id": "1346873610875654147",
-          "youtube": "UCqLlLx05ScUwxVHvevyaDFg"
+          "youtube_id": "UCqLlLx05ScUwxVHvevyaDFg"
         },
         "state": "TN",
         "state_name": "Tennessee",
@@ -11503,6 +11856,7 @@
         "phone": "202-224-2934",
         "social": {
           "facebook": "sen.johncornyn",
+          "flickr": "senjohncornyn",
           "twitter": "JohnCornyn",
           "twitter_id": "13218102",
           "youtube": "senjohncornyn",
@@ -11589,9 +11943,14 @@
         "party": "Democrat",
         "phone": "202-224-2023",
         "social": {
+          "bluesky": "markwarner.bsky.social",
           "facebook": "MarkRWarner",
           "instagram": "senatorwarner",
           "instagram_id": 515327940,
+          "linkedin": "markrwarner",
+          "mastodon": "@markwarner@mastodon.world",
+          "substack": "senatorwarner",
+          "threads": "senatorwarner",
           "twitter": "MarkWarner",
           "twitter_id": "7429102",
           "youtube": "SenatorMarkWarner",
@@ -11611,6 +11970,7 @@
         "party": "Democrat",
         "phone": "202-224-4024",
         "social": {
+          "bluesky": "kaine.senate.gov",
           "facebook": "SenatorKaine",
           "instagram": "sentimkaine",
           "youtube": "SenatorTimKaine",
@@ -11632,6 +11992,7 @@
         "party": "Independent",
         "phone": "202-224-5141",
         "social": {
+          "bluesky": "sanders.senate.gov",
           "facebook": "senatorsanders",
           "twitter": "SenSanders",
           "twitter_id": "29442313",
@@ -11655,6 +12016,7 @@
           "facebook": "PeterWelch",
           "instagram": "reppeterwelch",
           "instagram_id": 1559860900,
+          "tiktok": "senatorpeterwelch",
           "twitter": "PeterWelch",
           "twitter_id": "1410590874",
           "youtube": "reppeterwelch",
@@ -11676,7 +12038,9 @@
         "party": "Democrat",
         "phone": "202-224-3441",
         "social": {
+          "bluesky": "cantwell.senate.gov",
           "facebook": "senatorcantwell",
+          "flickr": "mariacantwell",
           "twitter": "SenatorCantwell",
           "twitter_id": "117501995",
           "youtube": "SenatorCantwell",
@@ -11696,8 +12060,11 @@
         "party": "Democrat",
         "phone": "202-224-2621",
         "social": {
+          "bluesky": "murray.senate.gov",
+          "flickr": "193902200@N08",
           "instagram": "senpattymurray",
           "instagram_id": 426137845,
+          "threads": "senpattymurray",
           "twitter": "PattyMurray",
           "twitter_id": "293131808",
           "youtube": "SenatorPattyMurray",
@@ -11742,6 +12109,7 @@
         "social": {
           "facebook": "senatortammybaldwin",
           "instagram": "senatorbaldwin",
+          "tiktok": "SenatorTammyBaldwin",
           "twitter": "SenatorBaldwin",
           "twitter_id": "1074518754",
           "youtube": "witammybaldwin",
