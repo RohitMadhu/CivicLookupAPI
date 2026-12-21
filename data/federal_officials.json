@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:55:34.584625+00:00",
+  "generated_at": "2026-12-21T18:25:26.070479+00:00",
   "house_by_district": {
     "AK:0": [
       {
@@ -11529,18 +11529,18 @@
         "url": "https://www.moreno.senate.gov"
       },
       {
-        "address": "304 Russell Senate Office Building Washington DC 20510",
-        "bioguide_id": "H001104",
+        "address": null,
+        "bioguide_id": "B000944",
         "chamber": "senate",
         "class": 3,
-        "name": "Jon Husted",
-        "office": "304 Russell Senate Office Building",
-        "party": "Republican",
-        "phone": "202-224-3353",
+        "name": "Sherrod Brown",
+        "office": null,
+        "party": "Democrat",
+        "phone": null,
         "social": {},
         "state": "OH",
         "state_name": "Ohio",
-        "url": "https://www.husted.senate.gov"
+        "url": null
       }
     ],
     "OK": [
