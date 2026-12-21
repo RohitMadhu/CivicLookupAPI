@@ -54196,7 +54196,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T05:37:56.861611+00:00",
+  "generated_at": "2026-12-21T15:15:49.607343+00:00",
   "indexes": {
     "id:house_abigail_spanberger": [
       "house_abigail_spanberger"
@@ -57686,12 +57686,12 @@
       "tradesWithLag": 78407
     },
     "estVolumeUsd": 8643950050,
-    "generatedAt": "2026-12-19T13:24:30.346Z",
+    "generatedAt": "2026-12-21T08:29:30.253Z",
     "lateFilings": 22148,
     "totalFilers": 459,
     "totalFilings": 56908,
     "totalParsedFilings": 7257,
     "totalTrades": 81147
   },
-  "upstream_generated_at": "2026-12-19T13:24:30.346Z"
+  "upstream_generated_at": "2026-12-21T08:29:30.253Z"
 }
