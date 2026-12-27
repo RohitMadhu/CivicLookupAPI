@@ -4557,37 +4557,117 @@
           "trump2": {
             "buys": 0,
             "late": 0,
-            "sells": 1,
-            "trades": 1,
-            "volume": 8001
+            "sells": 3,
+            "trades": 3,
+            "volume": 24002
           }
         },
         "chamber": "house",
-        "est_volume": 16901.5,
+        "est_volume": 32902.5,
         "full_name": "David Kustoff",
         "id": "house_david_kustoff",
         "late_filings": 0,
-        "latest": "2026-11-09",
+        "latest": "2026-12-16",
         "level": null,
         "office": "U.S. Representative \u00b7 TN-08",
         "party": "R",
         "photo_url": "https://unitedstates.github.io/images/congress/225x275/K000392.jpg",
         "purchases": 0,
-        "sales": 1,
+        "sales": 3,
         "state": "TN",
-        "trade_count": 3
+        "trade_count": 5
       },
-      "recent_trades": [],
+      "recent_trades": [
+        {
+          "account": null,
+          "agency": null,
+          "amount_range_high": 15000,
+          "amount_range_label": "$1,001 - $15,000",
+          "amount_range_low": 1001,
+          "asset_class": "stock",
+          "asset_name": "Netflix",
+          "asset_type": null,
+          "branch": "congress",
+          "chamber": "house",
+          "comment": null,
+          "days_to_file": 19,
+          "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+          "est_value": 8000.5,
+          "excess_since": 6.01284773769523,
+          "filer_id": "house_david_kustoff",
+          "filer_name": "David Kustoff",
+          "filing_date": "2026-12-16",
+          "filing_type": "PTR",
+          "id": "house_9116452_t1",
+          "is_late": 0,
+          "level": null,
+          "notification_received_over_30d": null,
+          "office": "U.S. Representative \u00b7 TN-08",
+          "owner": null,
+          "party": "R",
+          "public_date": "2026-12-16",
+          "ret_1y": null,
+          "ret_30d": null,
+          "ret_since": 7.648114244829561,
+          "row_index": 2,
+          "source_id": "house_clerk",
+          "state": "TN",
+          "ticker": "NFLX",
+          "transaction_date": "2026-11-27",
+          "transaction_type": "Sale (Full)"
+        },
+        {
+          "account": null,
+          "agency": null,
+          "amount_range_high": 15000,
+          "amount_range_label": "$1,001 - $15,000",
+          "amount_range_low": 1001,
+          "asset_class": "stock",
+          "asset_name": "Home Depot",
+          "asset_type": null,
+          "branch": "congress",
+          "chamber": "house",
+          "comment": null,
+          "days_to_file": 19,
+          "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+          "est_value": 8000.5,
+          "excess_since": -9.850094755482619,
+          "filer_id": "house_david_kustoff",
+          "filer_name": "David Kustoff",
+          "filing_date": "2026-12-16",
+          "filing_type": "PTR",
+          "id": "house_9116452_t0",
+          "is_late": 0,
+          "level": null,
+          "notification_received_over_30d": null,
+          "office": "U.S. Representative \u00b7 TN-08",
+          "owner": null,
+          "party": "R",
+          "public_date": "2026-12-16",
+          "ret_1y": null,
+          "ret_30d": null,
+          "ret_since": -8.214828248348288,
+          "row_index": 1,
+          "source_id": "house_clerk",
+          "state": "TN",
+          "ticker": "HD",
+          "transaction_date": "2026-11-27",
+          "transaction_type": "Sale (Full)"
+        }
+      ],
       "summary": {
-        "estimated_volume": 16901.5,
+        "estimated_volume": 32902.5,
         "late_filings": 0,
-        "latest_filing_date": null,
-        "latest_transaction_date": null,
+        "latest_filing_date": "2026-12-16",
+        "latest_transaction_date": "2026-11-27",
         "purchases": 0,
-        "recent_tickers": [],
-        "recent_trade_count": 0,
-        "sales": 1,
-        "trade_count": 3
+        "recent_tickers": [
+          "HD",
+          "NFLX"
+        ],
+        "recent_trade_count": 2,
+        "sales": 3,
+        "trade_count": 5
       }
     },
     "house_david_loebsack": {
@@ -42779,7 +42859,6 @@
           "TSCO",
           "TSLA",
           "TSN",
-          "TT",
           "TTD",
           "TTWO",
           "TW",
@@ -42822,7 +42901,7 @@
           "ZM",
           "ZTS"
         ],
-        "recent_trade_count": 728,
+        "recent_trade_count": 726,
         "sales": 4369,
         "trade_count": 11219
       }
@@ -56071,7 +56150,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T05:42:44.619158+00:00",
+  "generated_at": "2026-12-27T13:14:06.007845+00:00",
   "indexes": {
     "id:house_abigail_spanberger": [
       "house_abigail_spanberger"
@@ -59748,14 +59827,14 @@
   },
   "stats": {
     "bySource": {
-      "house_clerk": 103731,
+      "house_clerk": 103733,
       "oge_executive": 16414,
       "senate_efd": 8379
     },
     "congressLate": {
       "late": 19277,
       "members": 402,
-      "trades": 112110
+      "trades": 112112
     },
     "coverage": {
       "oge": {
@@ -59973,7 +60052,7 @@
       "unreadScans": {
         "before2025": 1859,
         "members": 152,
-        "reports": 1862
+        "reports": 1861
       }
     },
     "dateRange": {
@@ -59989,7 +60068,7 @@
           "late": false
         },
         {
-          "count": 41927,
+          "count": 41929,
           "key": "16-30",
           "label": "16-30d",
           "late": false
@@ -60023,25 +60102,25 @@
       "maxDaysToFile": 3698,
       "medianDaysToFile": 30,
       "p90DaysToFile": 78,
-      "tradesWithLag": 128509
+      "tradesWithLag": 128511
     },
-    "estVolumeUsd": 11471810097,
-    "generatedAt": "2026-12-26T06:17:19.314Z",
+    "estVolumeUsd": 11471826098,
+    "generatedAt": "2026-12-27T10:39:00.724Z",
     "lateFilings": 28166,
     "latestDisclosure": "2026-12-23",
     "recent": {
-      "bought": 32245587,
+      "bought": 32213087,
       "days": 30,
       "late": 2999,
       "medianDaysToFile": 418,
-      "members": 47,
+      "members": 48,
       "mostActive": {
         "id": "house_luciakayms_mcbath",
         "name": "Lucy McBath",
         "trades": 3012
       },
-      "sold": 25151326,
-      "to": "2026-12-26",
+      "sold": 25167327,
+      "to": "2026-12-27",
       "topStock": {
         "buyers": 4,
         "buys": 36,
@@ -60049,12 +60128,12 @@
         "sells": 20,
         "ticker": "AMZN"
       },
-      "trades": 3826
+      "trades": 3827
     },
     "totalFilers": 487,
     "totalFilings": 56323,
-    "totalParsedFilings": 8142,
-    "totalTrades": 128524
+    "totalParsedFilings": 8143,
+    "totalTrades": 128526
   },
-  "upstream_generated_at": "2026-12-26T06:17:19.314Z"
+  "upstream_generated_at": "2026-12-27T10:39:00.724Z"
 }
