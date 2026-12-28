@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:25:26.070479+00:00",
+  "generated_at": "2026-12-28T19:37:14.334592+00:00",
   "house_by_district": {
     "AK:0": [
       {
@@ -1116,32 +1116,6 @@
         "url": "https://aguilar.house.gov"
       }
     ],
-    "CA:34": [
-      {
-        "address": "506 Cannon House Office Building Washington DC 20515-0534",
-        "bioguide_id": "G000585",
-        "chamber": "house",
-        "district": "California District 34",
-        "district_number": 34,
-        "name": "Jimmy Gomez",
-        "office": "506 Cannon House Office Building",
-        "party": "Democrat",
-        "phone": "202-225-6235",
-        "social": {
-          "facebook": "RepJimmyGomez",
-          "flickr": "194951547@N06",
-          "instagram": "repjimmygomez",
-          "mastodon": "@RepJimmyGomez@mastodon.social",
-          "tiktok": "thejimmygomez",
-          "twitter": "RepJimmyGomez",
-          "twitter_id": "2371339658",
-          "youtube_id": "UCOmm091WM6D01xTdzsWNvbQ"
-        },
-        "state": "CA",
-        "state_name": "California",
-        "url": "https://gomez.house.gov"
-      }
-    ],
     "CA:35": [
       {
         "address": "2227 Rayburn House Office Building Washington DC 20515-0535",
@@ -1782,27 +1756,6 @@
         "state": "CO",
         "state_name": "Colorado",
         "url": "https://hurd.house.gov"
-      }
-    ],
-    "CO:4": [
-      {
-        "address": "1713 Longworth House Office Building Washington DC 20515-0604",
-        "bioguide_id": "B000825",
-        "chamber": "house",
-        "district": "Colorado District 4",
-        "district_number": 4,
-        "name": "Lauren Boebert",
-        "office": "1713 Longworth House Office Building",
-        "party": "Republican",
-        "phone": "202-225-4761",
-        "social": {
-          "facebook": "RepBoebert",
-          "twitter": "RepBoebert",
-          "twitter_id": "1342989756611907584"
-        },
-        "state": "CO",
-        "state_name": "Colorado",
-        "url": "https://boebert.house.gov"
       }
     ],
     "CO:5": [
